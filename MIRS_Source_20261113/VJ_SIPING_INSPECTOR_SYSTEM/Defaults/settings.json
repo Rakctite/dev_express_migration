@@ -1,0 +1,47 @@
+{
+  "SettingsPassword": "1234",
+  "RunMode": "Manual",
+  "WorkstationNumber": "01",
+  "LineNumber": "1",
+  "MachineNumber": "1",
+  "ManualProductionModel": "FREE30____",
+  "ProcessName": "Robotic Siping",
+  "Language": "en",
+  "ShowEmergencyStopButton": false,
+  "ShowMaintenanceCallButton": true,
+  "ShiftSchedule": {
+    "Enabled": true,
+    "Shift1Start": "06:00:00",
+    "Shift2Start": "14:00:00"
+  },
+  "LogRetentionDays": 31,
+  "Workstations": [
+    "01"
+  ],
+  "Rfid": {
+    "DeviceModel": "DTI513",
+    "MasterBaseUrl": "http://169.254.0.2",
+    "Port": 2,
+    "PollIntervalMilliseconds": 100,
+    "RetryDelaysSeconds": [
+      3
+    ],
+    "ReadMode": "Auto",
+    "Enabled": true
+  },
+  "OpcUa": {
+    "SendIntervalMilliseconds": 2000,
+    "RetryDelaysSeconds": [
+      5,
+      10,
+      30,
+      60
+    ],
+    "EndpointUrl": "opc.tcp://192.168.100.6:49320",
+    "StandbyEndpointUrl": "opc.tcp://192.168.100.7:49320",
+    "AuthenticationMode": "Anonymous",
+    "UserId": "",
+    "Password": "",
+    "Enabled": true
+  }
+}
