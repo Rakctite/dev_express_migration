@@ -1,0 +1,18 @@
+{
+  "SettingsPassword": "1234",
+  "WorkstationNumber": "01",
+  "LineNumber": "1",
+  "MachineNumber": "1",
+  "ManualProductionModel": "FREE30____",
+  "ProcessName": "Robotic Siping",
+  "Language": "en",
+  "ShiftSchedule": {
+    "Enabled": true,
+    "Shift1Start": "06:00:00",
+    "Shift2Start": "14:00:00"
+  },
+  "LogRetentionDays": 31,
+  "Workstations": [
+    "01"
+  ]
+}

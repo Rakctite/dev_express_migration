@@ -1,0 +1,1612 @@
+{
+  "Entries": [
+    {
+      "Key": "MainForm._modeDisplay",
+      "English": "MODE: MANUAL",
+      "Vietnamese": "MODE: MANUAL",
+      "Description": "메인 검사 화면 · _modeDisplay 표시 문구"
+    },
+    {
+      "Key": "MainForm._modeDisplay.State01",
+      "English": "MODE: AUTO",
+      "Vietnamese": "Cách: Tự động",
+      "Description": "상단 AUTO 모드 표시"
+    },
+    {
+      "Key": "MainForm._opcStatus.State01",
+      "English": "OPC CHECK",
+      "Vietnamese": "OPC Kiểm tra",
+      "Description": "OPC 접속 확인 중"
+    },
+    {
+      "Key": "MainForm._opcStatus.State04",
+      "English": "OPC OFF",
+      "Vietnamese": "OPC Tắt",
+      "Description": "OPC 연결 사용 안 함"
+    },
+    {
+      "Key": "MainForm._rfidStatus.State01",
+      "English": "RFID OFF",
+      "Vietnamese": "RFID Tắt",
+      "Description": "RFID 사용 안 함"
+    },
+    {
+      "Key": "MainForm._rfidStatus.State02",
+      "English": "RFID CHECK",
+      "Vietnamese": "RFID Kiểm tra",
+      "Description": "RFID 접속 확인"
+    },
+    {
+      "Key": "MainForm._rfidStatus.State03",
+      "English": "RFID READ",
+      "Vietnamese": "RFID Đọc",
+      "Description": "RFID 읽기 중"
+    },
+    {
+      "Key": "MainForm._settingsButton",
+      "English": "SETTING",
+      "Vietnamese": "Cài đặt",
+      "Description": "메인 화면 상단 설정 버튼"
+    },
+    {
+      "Key": "MainForm._processTitle",
+      "English": "PROC.",
+      "Vietnamese": "PROC.",
+      "Description": "메인 검사 화면 · _processTitle 표시 문구"
+    },
+    {
+      "Key": "MainForm._lineGroupTitle",
+      "English": "LINE",
+      "Vietnamese": "Chuyền",
+      "Description": "메인 검사 화면 · _lineGroupTitle 표시 문구"
+    },
+    {
+      "Key": "MainForm._machineGroupTitle",
+      "English": "MACHINE",
+      "Vietnamese": "Máy",
+      "Description": "메인 검사 화면 · _machineGroupTitle 표시 문구"
+    },
+    {
+      "Key": "MainForm._totalCountTitle",
+      "English": "TOTAL COUNT",
+      "Vietnamese": "Tổng số",
+      "Description": "메인 화면 · 현재 쉬프트의 저장 건수"
+    },
+    {
+      "Key": "MainForm._lastIdTitle",
+      "English": "LAST ID",
+      "Vietnamese": "LAST ID",
+      "Description": "메인 검사 화면 · _lastIdTitle 표시 문구"
+    },
+    {
+      "Key": "MainForm._seasonTitle",
+      "English": "SEASON",
+      "Vietnamese": "Mùa",
+      "Description": "메인 검사 화면 · _seasonTitle 표시 문구"
+    },
+    {
+      "Key": "MainForm._colorCodeTitle",
+      "English": "COLOR",
+      "Vietnamese": "Màu",
+      "Description": "메인 검사 화면 · _colorCodeTitle 표시 문구"
+    },
+    {
+      "Key": "MainForm._progressTitle",
+      "English": "PROGRESS",
+      "Vietnamese": "Phát triển",
+      "Description": "메인 검사 화면 · _progressTitle 표시 문구"
+    },
+    {
+      "Key": "MainForm.TagWaiting",
+      "English": "WAIT",
+      "Vietnamese": "Đợi",
+      "Description": "메인 화면 RFID 정보가 아직 없는 경우의 대기 표시"
+    },
+    {
+      "Key": "MainForm._modelTitle",
+      "English": "MODEL",
+      "Vietnamese": "Mã hàng",
+      "Description": "메인 화면의 모델 선택 제목"
+    },
+    {
+      "Key": "MainForm._robotStatus",
+      "English": "LOCKED",
+      "Vietnamese": "Khóa",
+      "Description": "공통 잠금 표시: 메인 ROBOT/MODEL/SIZE/SIDE/ISSUE TYPE 상태, OPC 비밀번호 표시 버튼"
+    },
+    {
+      "Key": "MainForm._robotStatus.State01",
+      "English": "SELECT NOW",
+      "Vietnamese": "Lựa chọn ngay",
+      "Description": "메인 ROBOT/MODEL/SIZE/SIDE/ISSUE TYPE의 공통 선택 요청 상태"
+    },
+    {
+      "Key": "MainForm._robotStatus.State02",
+      "English": "DONE",
+      "Vietnamese": "Làm",
+      "Description": "메인 ROBOT/MODEL/SIZE/SIDE/ISSUE TYPE의 공통 선택 완료 상태"
+    },
+    {
+      "Key": "MainForm._robotStatus.State03",
+      "English": "RFID WAIT",
+      "Vietnamese": "RFID đợi",
+      "Description": "메인 ROBOT/MODEL/SIZE/SIDE/ISSUE TYPE의 공통 RFID 대기 상태"
+    },
+    {
+      "Key": "MainForm._sizeTitle",
+      "English": "SIZE",
+      "Vietnamese": "Số",
+      "Description": "메인 화면의 신발 사이즈 선택 제목"
+    },
+    {
+      "Key": "MainForm._sideTitle",
+      "English": "SIDE",
+      "Vietnamese": "Mặt",
+      "Description": "메인 화면의 좌우 선택 제목"
+    },
+    {
+      "Key": "MainForm._issueTitle",
+      "English": "ISSUE TYPE",
+      "Vietnamese": "Loại vấn đề",
+      "Description": "메인 화면의 불량 종류 선택 제목"
+    },
+    {
+      "Key": "MainForm._issueCount",
+      "English": "SELECTED  {0}/3",
+      "Vietnamese": "Lựa chọn  {0}/3",
+      "Description": "불량 선택 개수 · {0}=선택된 개수"
+    },
+    {
+      "Key": "MainForm._feedback",
+      "English": "MANUAL MODE - Select product information in order.",
+      "Vietnamese": "Phương thúc thủ công- Chọn thông tin sảm phẩm trong đơn đặt hàng",
+      "Description": "메인 화면 수동 입력 안내 · MODEL → ROBOT → SIZE → SIDE 순서"
+    },
+    {
+      "Key": "MainForm._feedback.State01",
+      "English": "INSPECTION OPTIONS SAVED AND APPLIED",
+      "Vietnamese": "Kiểm tra phương án lưu lại và ứng dụng",
+      "Description": "메인 검사 화면 · _feedback 표시 문구"
+    },
+    {
+      "Key": "MainForm._feedback.MainModelRequired",
+      "English": "MANUAL MODEL REQUIRED - Select MODEL on the main screen.",
+      "Vietnamese": "MANUAL MODEL REQUIRED - Select MODEL on the main screen.",
+      "Description": "메인 MANUAL 생산 모델 미설정 또는 삭제 시 안내"
+    },
+    {
+      "Key": "MainForm._feedback.ManualModelSaved",
+      "English": "MANUAL PRODUCTION MODEL SAVED - {0}",
+      "Vietnamese": "MANUAL PRODUCTION MODEL SAVED - {0}",
+      "Description": "메인 화면 · 수동 생산 모델 저장 완료 · {0}=설정 모델명"
+    },
+    {
+      "Key": "MainForm._feedback.State02",
+      "English": "Complete the product information first.",
+      "Vietnamese": "Hoàn thành thông tin sản phẩm đầu tiên",
+      "Description": "메인 검사 화면 · _feedback 표시 문구"
+    },
+    {
+      "Key": "MainForm._feedback.State03",
+      "English": "A maximum of three issue types can be selected.",
+      "Vietnamese": "Tối đa của 3 loại vấn đề có thể lựa chọn",
+      "Description": "메인 검사 화면 · _feedback 표시 문구"
+    },
+    {
+      "Key": "MainForm._feedback.State04",
+      "English": "MODE CHANGE ERROR - {0}",
+      "Vietnamese": "Phương thức thay đổi bị lỗi - {0}",
+      "Description": "메인 검사 화면 · _feedback 표시 문구"
+    },
+    {
+      "Key": "MainForm._feedback.State05",
+      "English": "AUTO MODE - Waiting for a DTI513 RFID tag.",
+      "Vietnamese": "Phương thức tự động",
+      "Description": "메인 화면 AUTO 모드의 RFID 태그 대기 안내 (동일 의미 안내 통합)"
+    },
+    {
+      "Key": "MainForm._feedback.State07",
+      "English": "{0} MODE SAVED - RFID start/stop failed. Check the reader.",
+      "Vietnamese": "Phương thức lưu lại-RFID khởi động/ Ngừng lỗi. Kiểm tra thiết bị đọc - {0}",
+      "Description": "메인 검사 화면 · _feedback 표시 문구"
+    },
+    {
+      "Key": "MainForm._feedback.State08",
+      "English": "{0} SETTING FAILED - {1}",
+      "Vietnamese": "{0} SETTING FAILED - {1}",
+      "Description": "메인 검사 화면 · _feedback 표시 문구"
+    },
+    {
+      "Key": "MainForm._feedback.State09",
+      "English": "BASIC INFORMATION SETTING FAILED - {0}",
+      "Vietnamese": "Thông tin cơ bản cài đặt lỗi - {0}",
+      "Description": "메인 검사 화면 · _feedback 표시 문구"
+    },
+    {
+      "Key": "MainForm._feedback.State10",
+      "English": "BASIC INFORMATION SAVED - LINE {0} | MACHINE {1} | WORKSTATION ID {2}",
+      "Vietnamese": "Thông tin cơ bản lưu trữ-Chuyền {0} | Máy {1} |WORKSTATION ID {2}",
+      "Description": "메인 검사 화면 · _feedback 표시 문구"
+    },
+    {
+      "Key": "MainForm._feedback.State11",
+      "English": "RFID CONNECTING - {0} | P{1} | {2}",
+      "Vietnamese": "RFID Kết nối - {0} | P{1} | {2}",
+      "Description": "메인 검사 화면 · _feedback 표시 문구"
+    },
+    {
+      "Key": "MainForm._feedback.State12",
+      "English": "RFID SETTINGS SAVED - {0} | P{1} | {2}",
+      "Vietnamese": "RFID Cài đặt và lưu lại- {0} | P{1} | {2}",
+      "Description": "메인 검사 화면 · _feedback 표시 문구"
+    },
+    {
+      "Key": "MainForm._feedback.State13",
+      "English": "RFID SETTINGS SAVED - Reconnection failed. Check the reader connection.",
+      "Vietnamese": "RFID Cài đặt và lưu lại-Kết nối lại bị lỗi. Kiểm tra thiết bị đọc kết nối",
+      "Description": "메인 검사 화면 · _feedback 표시 문구"
+    },
+    {
+      "Key": "MainForm._feedback.State14",
+      "English": "RFID OK - Last ID {0}",
+      "Vietnamese": "RFID Đạt - Last ID - {0}",
+      "Description": "메인 검사 화면 · _feedback 표시 문구"
+    },
+    {
+      "Key": "MainForm._feedback.State15",
+      "English": "Required information is missing.",
+      "Vietnamese": "Yêu cầu thông tin bị lỗi",
+      "Description": "메인 검사 화면 · _feedback 표시 문구"
+    },
+    {
+      "Key": "MainForm._feedback.State16",
+      "English": "SAVE FAILED - {0}",
+      "Vietnamese": "Lưu trữ bị lỗi - {0}",
+      "Description": "메인 검사 화면 · _feedback 표시 문구"
+    },
+    {
+      "Key": "MainForm._feedback.State17",
+      "English": "SAVED - OPC UA SENT",
+      "Vietnamese": "Lưu - OPC UA gửi",
+      "Description": "검사 저장 및 전송 완료 안내"
+    },
+    {
+      "Key": "MainForm._feedback.State18",
+      "English": "SAVED LOCALLY - AUTOMATIC TRANSMISSION QUEUED",
+      "Vietnamese": "Lưu trũ cục bộ- Tự động chuyển giao chuỗi dữ liệu",
+      "Description": "로컬 저장 완료·자동 전송 대기 안내"
+    },
+    {
+      "Key": "MainForm._feedback.LoadingStop.Sending",
+      "English": "SENDING LOADING STOP REQUEST",
+      "Vietnamese": "ĐANG GỬI YÊU CẦU DỪNG NẠP SẢN PHẨM",
+      "Description": "제품 투입 차단 요청 전송 중 안내"
+    },
+    {
+      "Key": "MainForm._feedback.LoadingStop.Sent",
+      "English": "LOADING STOP REQUEST SENT",
+      "Vietnamese": "ĐÃ GỬI YÊU CẦU DỪNG NẠP SẢN PHẨM",
+      "Description": "서버가 제품 투입 차단 요청의 OPC UA 쓰기를 확인했을 때 표시"
+    },
+    {
+      "Key": "MainForm._feedback.LoadingStop.Partial",
+      "English": "LOADING STOP · ONE SERVER CONFIRMED",
+      "Vietnamese": "DỪNG NẠP SẢN PHẨM · CHỈ MỘT MÁY CHỦ XÁC NHẬN",
+      "Description": "제품 투입 차단 요청을 Active와 Standby 중 한 서버만 확인했을 때 표시"
+    },
+    {
+      "Key": "MainForm._feedback.LoadingStop.Unconfirmed",
+      "English": "LOADING STOP REQUEST NOT CONFIRMED",
+      "Vietnamese": "CHƯA XÁC NHẬN YÊU CẦU DỪNG NẠP SẢN PHẨM",
+      "Description": "제품 투입 차단 요청 쓰기를 확인하지 못했을 때 표시"
+    },
+    {
+      "Key": "MainForm._feedback.TeamCall.Partial",
+      "English": "{0} CALL · ONE SERVER CONFIRMED",
+      "Vietnamese": "GỌI {0} · CHỈ MỘT MÁY CHỦ XÁC NHẬN",
+      "Description": "좌측 하단 · 팀 호출을 한 서버만 확인했을 때 ({0}=팀 이름)"
+    },
+    {
+      "Key": "MainForm._feedback.TeamCall.Unconfirmed",
+      "English": "{0} CALL NOT CONFIRMED",
+      "Vietnamese": "CHƯA XÁC NHẬN CUỘC GỌI {0}",
+      "Description": "좌측 하단 · 팀 호출을 서버에서 확인하지 못했을 때 ({0}=팀 이름)"
+    },
+    {
+      "Key": "MainForm._feedback.TeamCall.OpcOff",
+      "English": "{0} CALL NOT SENT · OPC OFF",
+      "Vietnamese": "CHƯA GỌI {0} · OPC ĐANG TẮT",
+      "Description": "좌측 하단 · OPC UA가 꺼져 팀 호출을 전송하지 못했을 때 ({0}=팀 이름)"
+    },
+    {
+      "Key": "MainForm._feedback.TeamCall.NoMachine",
+      "English": "{0} CALL NOT SENT · CHECK LINE / MACHINE",
+      "Vietnamese": "CHƯA GỌI {0} · KIỂM TRA CHUYỀN / MÁY",
+      "Description": "좌측 하단 · 팀 호출 대상 라인 또는 설비가 없을 때 ({0}=팀 이름)"
+    },
+    {
+      "Key": "MainForm._feedback.TeamCall.NoWorkstation",
+      "English": "{0} CALL NOT SENT · CHECK WORKSTATION ID",
+      "Vietnamese": "CHƯA GỌI {0} · KIỂM TRA MÃ TRẠM",
+      "Description": "좌측 하단 · 팀 호출에 필요한 Workstation ID가 없을 때 ({0}=팀 이름)"
+    },
+    {
+      "Key": "MainForm._feedback.DuplicateSave",
+      "English": "ALREADY SAVED - SAME LAST ID, SIZE AND L/R",
+      "Vietnamese": "ĐÃ LƯU - TRÙNG LAST ID, CỠ VÀ L/R",
+      "Description": "AUTO에서 직전 저장 건과 라스트 ID·사이즈·L/R이 같을 때 표시"
+    },
+    {
+      "Key": "MainForm._feedback.Text021",
+      "English": "OPC UA SETTINGS SAVED - {0}",
+      "Vietnamese": "OPC UA cài đặt lưu lại - {0}",
+      "Description": "OPC 설정 적용 안내 · {0}=서버 주소"
+    },
+    {
+      "Key": "MainForm._feedback.Text022",
+      "English": "OPC UA DISABLED - {0}",
+      "Vietnamese": "OPC UA vô hiệu - {0}",
+      "Description": "OPC 전송 중지 안내 · {0}=서버 주소"
+    },
+    {
+      "Key": "MainForm._feedback.Text023",
+      "English": "RFID communication failed: {0}",
+      "Vietnamese": "RFID kết nối bị lỗi - {0}",
+      "Description": "RFID 통신 실패 안내 · {0}=오류 상세"
+    },
+    {
+      "Key": "MainForm._outboxStatus.Text024",
+      "English": "OPC UA | PENDING {0} | {1}",
+      "Vietnamese": "OPC UA | Chờ đợi {0} | {1}",
+      "Description": "메인 화면 전송 상태 · {0}=대기 건수, {1}=상태·대기시간·검토 건수"
+    },
+    {
+      "Key": "Outbox.State.Text044",
+      "English": "STARTING",
+      "Vietnamese": "Bắt đầu",
+      "Description": "메인 화면 OPC 전송 상태 표시 · STARTING (통신·로그 원본 상태는 유지)"
+    },
+    {
+      "Key": "Outbox.State.Text045",
+      "English": "UP TO DATE",
+      "Vietnamese": "Tới ngày",
+      "Description": "메인 화면 OPC 전송 상태 표시 · UP TO DATE (통신·로그 원본 상태는 유지)"
+    },
+    {
+      "Key": "Outbox.State.Text046",
+      "English": "PAUSED - OPC OFF",
+      "Vietnamese": "Ngùng-OPC Tắt",
+      "Description": "메인 화면 OPC 전송 상태 표시 · PAUSED - OPC OFF (통신·로그 원본 상태는 유지)"
+    },
+    {
+      "Key": "Outbox.State.Text047",
+      "English": "WAITING",
+      "Vietnamese": "Chờ",
+      "Description": "메인 화면 OPC 전송 상태 표시 · WAITING (통신·로그 원본 상태는 유지)"
+    },
+    {
+      "Key": "Outbox.State.Text048",
+      "English": "AUTO RETRY",
+      "Vietnamese": "Tự động thử lại",
+      "Description": "메인 화면 OPC 전송 상태 표시 · AUTO RETRY (통신·로그 원본 상태는 유지)"
+    },
+    {
+      "Key": "Outbox.State.Text049",
+      "English": "SENDING",
+      "Vietnamese": "Gửi đi",
+      "Description": "메인 화면 OPC 전송 상태 표시 · SENDING (통신·로그 원본 상태는 유지)"
+    },
+    {
+      "Key": "Outbox.State.Text050",
+      "English": "SENT",
+      "Vietnamese": "Đã gửi",
+      "Description": "메인 화면 OPC 전송 상태 표시 · SENT (통신·로그 원본 상태는 유지)"
+    },
+    {
+      "Key": "Outbox.State.Failed",
+      "English": "FAILED",
+      "Vietnamese": "Gửi thất bại",
+      "Description": "메인 화면 OPC 전송 실패 상태"
+    },
+    {
+      "Key": "Outbox.State.Text052",
+      "English": "CHECK CONNECTION SETTINGS",
+      "Vietnamese": "Kiểm tra cài đặt kết nối",
+      "Description": "메인 화면 OPC 전송 상태 표시 · CHECK CONNECTION SETTINGS (통신·로그 원본 상태는 유지)"
+    },
+    {
+      "Key": "Outbox.State.Text053",
+      "English": "STORAGE ERROR",
+      "Vietnamese": "Lưu kho lỗi",
+      "Description": "메인 화면 OPC 전송 상태 표시 · STORAGE ERROR (통신·로그 원본 상태는 유지)"
+    },
+    {
+      "Key": "Outbox.State.Text054",
+      "English": "STOPPED",
+      "Vietnamese": "Dừng",
+      "Description": "메인 화면 OPC 전송 상태 표시 · STOPPED (통신·로그 원본 상태는 유지)"
+    },
+    {
+      "Key": "MainForm._emergencyStopButton.LoadingStop",
+      "English": "LOADING STOP",
+      "Vietnamese": "DỪNG NẠP SẢN PHẨM",
+      "Description": "메인 화면 하단 제품 투입 차단 버튼과 확인창 제목"
+    },
+    {
+      "Key": "MainForm._teamCall1Button",
+      "English": "CALL",
+      "Vietnamese": "GỌI",
+      "Description": "메인 화면 하단 TPM, MODERN, PROD 호출 버튼의 첫 줄"
+    },
+    {
+      "Key": "MainForm.TeamCallName.Tpm",
+      "English": "TPM",
+      "Vietnamese": "TPM",
+      "Description": "메인 화면의 1번 호출 팀 이름"
+    },
+    {
+      "Key": "MainForm.TeamCallName.Modern",
+      "English": "MODERN",
+      "Vietnamese": "MODERN",
+      "Description": "메인 화면의 2번 호출 팀 이름"
+    },
+    {
+      "Key": "MainForm.TeamCallName.Production",
+      "English": "PROD",
+      "Vietnamese": "Sản Xuất",
+      "Description": "메인 화면의 3번 호출 팀 이름"
+    },
+    {
+      "Key": "MainForm._cancelButton",
+      "English": "CANCEL",
+      "Vietnamese": "Hủy bỏ",
+      "Description": "공통 취소 버튼: 메인, 기초 정보·RFID·OPC 수정, 검사 옵션, 터치 키보드"
+    },
+    {
+      "Key": "MainForm._saveButton",
+      "English": "SAVE",
+      "Vietnamese": "Lưu",
+      "Description": "메인 화면 하단 검사 저장 버튼"
+    },
+    {
+      "Key": "MainForm._saveCompletionBanner",
+      "English": "SAVE COMPLETED",
+      "Vietnamese": "Hoàn thành lưu trữ",
+      "Description": "메인 검사 화면 · _saveCompletionBanner 표시 문구"
+    },
+    {
+      "Key": "MainForm._saveCompletionBanner.Failed",
+      "English": "SAVE FAILED",
+      "Vietnamese": "LƯU THẤT BẠI",
+      "Description": "메인 검사 화면 저장 실패 배너"
+    },
+    {
+      "Key": "MainForm._teamCallNotice",
+      "English": "{0} CALL REQUESTED",
+      "Vietnamese": "ĐÃ YÊU CẦU GỌI {0}",
+      "Description": "팀 호출을 누르면 중앙에 잠깐 표시되는 안내 · {0}은 팀 이름"
+    },
+    {
+      "Key": "SettingsForm.$title",
+      "English": "MDRS Settings",
+      "Vietnamese": "MDRS Cài đặt",
+      "Description": "설정 화면 · 공통 안내 팝업에서 함께 사용하는 문구: MDRS Settings"
+    },
+    {
+      "Key": "SettingsForm._titleLabel",
+      "English": "SYSTEM SETTINGS",
+      "Vietnamese": "Cài đặt hệ thồng",
+      "Description": "설정 화면 상단 제목과 시스템 설정 영역 제목"
+    },
+    {
+      "Key": "SettingsForm._subtitleLabel",
+      "English": "Basic information and DB Server connection",
+      "Vietnamese": "Thông tin cơ bản và kết nối DB Server",
+      "Description": "설정 화면 안내"
+    },
+    {
+      "Key": "SettingsForm._basicTitle",
+      "English": "BASIC INFORMATION",
+      "Vietnamese": "Thông tin cơ bản",
+      "Description": "설정 화면의 기초 정보 제목·수정 행 제목, 기초 정보 수정 팝업 제목"
+    },
+    {
+      "Key": "SettingsForm._processTitle",
+      "English": "PROCESS NAME",
+      "Vietnamese": "Tên qui trình",
+      "Description": "설정 화면 공정명 제목, 기초 정보 공정명 라벨, 공정명 터치 입력 제목"
+    },
+    {
+      "Key": "SettingsForm._lineTitle",
+      "English": "LINE NUMBER",
+      "Vietnamese": "Số thứ tự chuyền",
+      "Description": "시스템 설정 화면 · _lineTitle 표시 문구"
+    },
+    {
+      "Key": "SettingsForm._machineTitle",
+      "English": "MACHINE NUMBER",
+      "Vietnamese": "Số thứ tự máy",
+      "Description": "시스템 설정 화면 · _machineTitle 표시 문구"
+    },
+    {
+      "Key": "SettingsForm._rootTitle",
+      "English": "DATA ROOT",
+      "Vietnamese": "Nguồn gốc dữ liệu",
+      "Description": "시스템 설정 화면 · _rootTitle 표시 문구"
+    },
+    {
+      "Key": "SettingsForm._languageTitle",
+      "English": "LANGUAGE",
+      "Vietnamese": "Ngôn ngữ",
+      "Description": "시스템 설정 화면 · _languageTitle 표시 문구"
+    },
+    {
+      "Key": "SettingsForm._editBasicButton",
+      "English": "EDIT",
+      "Vietnamese": "Chỉnh sửa",
+      "Description": "설정 화면의 기초 정보·RFID·OPC 공통 수정 버튼"
+    },
+    {
+      "Key": "SettingsForm._configFilesTitle",
+      "English": "SETTING FILES",
+      "Vietnamese": "Cài đặt tệp",
+      "Description": "시스템 설정 화면 · _configFilesTitle 표시 문구"
+    },
+    {
+      "Key": "SettingsForm._openInspectionOptionsButton",
+      "English": "INSPECTION OPTIONS",
+      "Vietnamese": "Phương án kiểm tra",
+      "Description": "설정 화면 · 검사 옵션 편집에서 함께 사용하는 문구: INSPECTION OPTIONS"
+    },
+    {
+      "Key": "SettingsForm._openConfigFolderButton",
+      "English": "OPEN SETTING FOLDER",
+      "Vietnamese": "Mở cài đặt thư mục",
+      "Description": "시스템 설정 화면 · _openConfigFolderButton 표시 문구"
+    },
+    {
+      "Key": "SettingsForm._startupTitle",
+      "English": "WINDOWS STARTUP",
+      "Vietnamese": "Cửa sổ khởi động",
+      "Description": "시스템 설정 화면 · _startupTitle 표시 문구"
+    },
+    {
+      "Key": "SettingsForm._startupSummary",
+      "English": "Start MDRS for all users at Windows sign-in.",
+      "Vietnamese": "Khởi động  MDRS cho tất cả người dùng tại cửa sổ đăng nhập",
+      "Description": "시스템 설정 화면 · _startupSummary 표시 문구"
+    },
+    {
+      "Key": "SettingsForm._startupSummary.State01",
+      "English": "Administrator approval canceled. Windows startup was not changed.",
+      "Vietnamese": "Người chịu trách nhiệm xóa quyền phê duyệt.  Cửa sổ khởi động không thể thay đổi",
+      "Description": "관리자 승인 취소 안내"
+    },
+    {
+      "Key": "SettingsForm._startupSummary.State02",
+      "English": "Startup update failed: {0}",
+      "Vietnamese": "Khởi động lại cập nhật lỗi - {0}",
+      "Description": "자동 실행 변경 실패 · {0}=오류 상세"
+    },
+    {
+      "Key": "SettingsForm._startupSummary.State03",
+      "English": "Unable to read Windows startup registration: {0}",
+      "Vietnamese": "Không thể đọccửa sổ khởi động đăng ký - {0}",
+      "Description": "자동 실행 정보 확인 실패 · {0}=오류 상세"
+    },
+    {
+      "Key": "SettingsForm._startupSummary.State04",
+      "English": "Install MDRS before changing Windows startup.",
+      "Vietnamese": "Cài đặt MDRS trước khi thay đổi cửa sổ khởi động",
+      "Description": "설치 전 자동 실행 설정 제한"
+    },
+    {
+      "Key": "SettingsForm._startupSummary.State05",
+      "English": "Windows startup is enabled for all users.",
+      "Vietnamese": "Cửa sổ khởi động cho phép tất cả người dùng",
+      "Description": "윈도우 자동 실행 켜짐 안내"
+    },
+    {
+      "Key": "SettingsForm._startupSummary.State06",
+      "English": "Windows startup is disabled.",
+      "Vietnamese": "Cửa sổ khởi động vô hiệu",
+      "Description": "윈도우 자동 실행 꺼짐 안내"
+    },
+    {
+      "Key": "SettingsForm._startupSummary.Text025",
+      "English": "{0} - All users at Windows sign-in. Changes require administrator approval.",
+      "Vietnamese": "Tất cả người dùng đăng nhập vào cửa sổ. Tháy đổi yêu cầu Người chịu trách nhiệm phê duyệt - {0}",
+      "Description": "윈도우 자동 실행 안내 · {0}=ON/OFF"
+    },
+    {
+      "Key": "SettingsForm._startupSummary.Text026",
+      "English": "Conflicting MDRS startup shortcut. Ask an administrator to check it.",
+      "Vietnamese": "Kết nối MDRS khởi động đường tắt, Hỏi Người chịu trách nhiệm để kiểm tra nó",
+      "Description": "중복 자동 실행 바로가기 안내"
+    },
+    {
+      "Key": "SettingsForm._startupButton",
+      "English": "OFF",
+      "Vietnamese": "Tăt",
+      "Description": "시스템 설정 화면 · _startupButton 표시 문구"
+    },
+    {
+      "Key": "SettingsForm._startupButton.State01",
+      "English": "ON",
+      "Vietnamese": "Mở",
+      "Description": "윈도우 자동 실행 켜짐"
+    },
+    {
+      "Key": "SettingsForm._startupButton.State02",
+      "English": "UNAVAILABLE",
+      "Vietnamese": "Không có hiệu lực",
+      "Description": "윈도우 자동 실행 변경 불가"
+    },
+    {
+      "Key": "SettingsForm._mainButtonsTitle",
+      "English": "MAIN SCREEN BUTTONS",
+      "Vietnamese": "Nút trên màn hình chính",
+      "Description": "설정 화면 · 메인 버튼 표시 설정 항목"
+    },
+    {
+      "Key": "SettingsForm._showEmergencyStopButton.LoadingStopVisible",
+      "English": "LOADING STOP · VISIBLE",
+      "Vietnamese": "DỪNG NẠP SẢN PHẨM · Hiện",
+      "Description": "설정 화면 · 제품 투입 차단 버튼 표시 상태"
+    },
+    {
+      "Key": "SettingsForm._showEmergencyStopButton.LoadingStopHidden",
+      "English": "LOADING STOP · HIDDEN",
+      "Vietnamese": "DỪNG NẠP SẢN PHẨM · Ẩn",
+      "Description": "설정 화면 · 제품 투입 차단 버튼 숨김 상태"
+    },
+    {
+      "Key": "SettingsForm._showMaintenanceCallButton",
+      "English": "MAINTENANCE · VISIBLE",
+      "Vietnamese": "Gọi bảo trì · Hiện",
+      "Description": "설정 화면 · 공무 호출 버튼 표시 상태"
+    },
+    {
+      "Key": "SettingsForm._showMaintenanceCallButton.Hidden",
+      "English": "MAINTENANCE · HIDDEN",
+      "Vietnamese": "Gọi bảo trì · Ẩn",
+      "Description": "설정 화면 · 공무 호출 버튼 숨김 상태"
+    },
+    {
+      "Key": "SettingsForm._shiftTimesTitle",
+      "English": "SHIFT TIMES",
+      "Vietnamese": "Giờ bắt đầu ca",
+      "Description": "설정 화면 · 쉬프트 시작 시각 설정 항목"
+    },
+    {
+      "Key": "SettingsForm._shift1StartButton",
+      "English": "SHIFT 1 START · {0}",
+      "Vietnamese": "Bắt đầu ca 1 · {0}",
+      "Description": "설정 화면 · 1쉬프트 시작 시각 변경"
+    },
+    {
+      "Key": "SettingsForm._shift2StartButton",
+      "English": "SHIFT 2 START · {0}",
+      "Vietnamese": "Bắt đầu ca 2 · {0}",
+      "Description": "설정 화면 · 2쉬프트 시작 시각 변경"
+    },
+    {
+      "Key": "SettingsForm._shiftTimesEnabledButton.TotalCountOn",
+      "English": "TOTAL COUNT RESET · ON",
+      "Vietnamese": "ĐẶT LẠI TỔNG SỐ · BẬT",
+      "Description": "설정 화면 · 교대마다 카운트 초기화 켜짐"
+    },
+    {
+      "Key": "SettingsForm._shiftTimesEnabledButton.TotalCountOff",
+      "English": "TOTAL COUNT RESET · OFF",
+      "Vietnamese": "ĐẶT LẠI TỔNG SỐ · TẮT",
+      "Description": "설정 화면 · 교대마다 카운트 초기화 꺼짐"
+    },
+    {
+      "Key": "SettingsForm._currentModeTitle",
+      "English": "CURRENT MODE",
+      "Vietnamese": "Phương thức hiện tại",
+      "Description": "시스템 설정 화면 · _currentModeTitle 표시 문구"
+    },
+    {
+      "Key": "SettingsForm._applyStatusLabel.ManualModelLocked",
+      "English": "Switch to MANUAL mode to change the production model.",
+      "Vietnamese": "Switch to MANUAL mode to change the production model.",
+      "Description": "설정 화면 · 수동 생산 모델은 MANUAL에서만 변경 가능"
+    },
+    {
+      "Key": "SettingsForm._applyStatusLabel",
+      "English": "{0} could not be applied. {1}",
+      "Vietnamese": "Không thể ứng dụng - {0} {1}",
+      "Description": "시스템 설정 화면 · _applyStatusLabel 표시 문구"
+    },
+    {
+      "Key": "SettingsForm._applyStatusLabel.State01",
+      "English": "Applying {0}...",
+      "Vietnamese": "Ứng dụng - {0}",
+      "Description": "시스템 설정 화면 · _applyStatusLabel 표시 문구"
+    },
+    {
+      "Key": "SettingsForm._applyStatusLabel.Text027",
+      "English": "No apply handler is configured. No changes were saved.",
+      "Vietnamese": "Không ứng dụng người cho định hình, Không thay đổi để lưu trữ",
+      "Description": "설정 저장 처리 미연결 안내"
+    },
+    {
+      "Key": "SettingsForm._applyStatusLabel.Text028",
+      "English": "{0} mode applied.",
+      "Vietnamese": "Phương thức ứng dụng - {0}",
+      "Description": "모드 변경 완료 안내"
+    },
+    {
+      "Key": "SettingsForm._applyStatusLabel.Text029",
+      "English": "Mode saved, but RFID start/stop failed. Check the reader.",
+      "Vietnamese": "Phương thức lưu trữ nhưnng RFID khởi động/Tắt bị lỗi. Kiểm tra phương thức đọc",
+      "Description": "모드 저장 후 RFID 연결 경고"
+    },
+    {
+      "Key": "SettingsForm._applyStatusLabel.Text030",
+      "English": "BASIC INFORMATION saved and applied.",
+      "Vietnamese": "Thông tin cơ bản lưu và áp dụng",
+      "Description": "기초 정보 저장 완료"
+    },
+    {
+      "Key": "SettingsForm._applyStatusLabel.Text031",
+      "English": "RFID settings saved. Reconnection requested; check the RFID status indicator.",
+      "Vietnamese": "RFID cài đặt lưu lại. Yêu cầu kết nối lại, kiểm tra tình trạng biểu thị",
+      "Description": "RFID 재연결 안내"
+    },
+    {
+      "Key": "SettingsForm._applyStatusLabel.Text032",
+      "English": "RFID settings saved. The reader remains off in MANUAL mode.",
+      "Vietnamese": "RFID cài đặt lưu lại. Thiết bị đọc còn lại tắt trong phương thúc thủ công",
+      "Description": "수동 모드 RFID 설정 저장 안내"
+    },
+    {
+      "Key": "SettingsForm._applyStatusLabel.Text033",
+      "English": "RFID settings saved, but reconnection failed. Check the RFID status and connection.",
+      "Vietnamese": "RFID cài đặt lưu lại. nhưngThiết bị đọc lỗi. Kiểm tra RFID tình trạng và kết nối.",
+      "Description": "RFID 재연결 실패 안내"
+    },
+    {
+      "Key": "SettingsForm._applyStatusLabel.Text034",
+      "English": "OPC UA settings saved and applied.",
+      "Vietnamese": "OPC UA lưu cài đặt và áp dụng",
+      "Description": "OPC 설정 저장 완료"
+    },
+    {
+      "Key": "SettingsForm._applyStatusLabel.Text035",
+      "English": "{0} was not saved. {1}",
+      "Vietnamese": "Không thể lưu - {0} {1}",
+      "Description": "설정 저장 실패 · {0}=항목, {1}=오류 상세"
+    },
+    {
+      "Key": "SettingsForm._applyStatusLabel.MainScreenButtonsSaved",
+      "English": "MAIN SCREEN BUTTONS saved and applied.",
+      "Vietnamese": "Đã lưu cài đặt nút trên màn hình chính.",
+      "Description": "설정 화면 · 메인 버튼 표시 설정 저장 완료"
+    },
+    {
+      "Key": "SettingsForm._applyStatusLabel.ShiftTimesSaved",
+      "English": "SHIFT TIMES saved and applied.",
+      "Vietnamese": "Đã lưu và áp dụng giờ bắt đầu ca.",
+      "Description": "설정 화면 · 쉬프트 시작 시각 저장 완료"
+    },
+    {
+      "Key": "SettingsForm._openLogsFolderButton",
+      "English": "OPEN LOG FOLDER",
+      "Vietnamese": "Mở thư mục",
+      "Description": "시스템 설정 화면 · _openLogsFolderButton 표시 문구"
+    },
+    {
+      "Key": "SettingsForm._closeButton",
+      "English": "CLOSE",
+      "Vietnamese": "Đóng",
+      "Description": "시스템 설정 화면 · _closeButton 표시 문구"
+    },
+    {
+      "Key": "BasicInformationTouchSettingsForm.$title",
+      "English": "MDRS Basic Information Settings",
+      "Vietnamese": "MDRS cài đặt thông tin cơ bản",
+      "Description": "기초 정보 수정 팝업 · $title 표시 문구"
+    },
+    {
+      "Key": "BasicInformationTouchSettingsForm._subtitleLabel",
+      "English": "Process, line number, and workstation identification",
+      "Vietnamese": "Quy trình, số chuyền và mã trạm làm việc",
+      "Description": "기초 정보 입력 화면 안내"
+    },
+    {
+      "Key": "BasicInformationTouchSettingsForm._lineNumberLabel",
+      "English": "LINE NUMBER (1-99)",
+      "Vietnamese": "Số thứ tự chuyền",
+      "Description": "기초 정보 수정 · 터치 키보드에서 함께 사용하는 문구: LINE NUMBER (1-99)"
+    },
+    {
+      "Key": "BasicInformationTouchSettingsForm._machineNumberLabel",
+      "English": "MACHINE NUMBER (1-99)",
+      "Vietnamese": "Số thứ tự máy",
+      "Description": "기초 정보 수정 · 터치 키보드에서 함께 사용하는 문구: MACHINE NUMBER (1-99)"
+    },
+    {
+      "Key": "BasicInformationTouchSettingsForm._validationLabel",
+      "English": "LINE: 1-99 | WORKSTATION ID: 01-99 | PROCESS NAME: max 64 characters.",
+      "Vietnamese": "Chuyền: 1-99 | Mã trạm: 01-99 | Tên quy trình: tối đa 64 ký tự.",
+      "Description": "기초 정보 입력 규칙"
+    },
+    {
+      "Key": "BasicInformationTouchSettingsForm._validationLabel.State01",
+      "English": "Defaults loaded. Press APPLY to save.",
+      "Vietnamese": "Mặc định tải. Nhấn áp dụng để lưu",
+      "Description": "기초 정보·RFID·OPC 수정 팝업의 공통 기본값 불러오기 안내"
+    },
+    {
+      "Key": "BasicInformationTouchSettingsForm._validationLabel.Text013",
+      "English": "PROCESS NAME is required.",
+      "Vietnamese": "Tên qui trình là yêu cầu",
+      "Description": "기초 정보 수정 · 터치 키보드에서 함께 사용하는 문구: PROCESS NAME is required."
+    },
+    {
+      "Key": "BasicInformationTouchSettingsForm._validationLabel.Text014",
+      "English": "PROCESS NAME must be {0} characters or fewer.",
+      "Vietnamese": "Tên qui trình phải được {0} ký tự hoặc số ít",
+      "Description": "기초 정보 수정 · 터치 키보드에서 함께 사용하는 문구: PROCESS NAME must be {0} characters or fewer."
+    },
+    {
+      "Key": "BasicInformationTouchSettingsForm._validationLabel.Text015",
+      "English": "PROCESS NAME must be a single line without control characters.",
+      "Vietnamese": "Tên qui trình phải là chuyền đơn không được điều khiển ký tự",
+      "Description": "기초 정보 수정 · 터치 키보드에서 함께 사용하는 문구: PROCESS NAME must be a single line without control characters."
+    },
+    {
+      "Key": "BasicInformationTouchSettingsForm._validationLabel.Text016",
+      "English": "{0}: enter 1-99 using at most 2 digits (no letters, signs, or decimals).",
+      "Vietnamese": "{0}: Nhập 1-99 sủ dụng tại hầu hết 2 con số ( không chữ, ký hay thập phân).",
+      "Description": "기초 정보 수정 · 터치 키보드에서 함께 사용하는 문구: {0}: enter 1-99 using at most 2 digits (no letters, signs, or decimals)."
+    },
+    {
+      "Key": "BasicInformationTouchSettingsForm._resetDefaultsButton",
+      "English": "RESET DEFAULTS",
+      "Vietnamese": "Mặc định khởi động lại",
+      "Description": "공통 기본값 초기화 버튼: 기초 정보·RFID·OPC 수정, 검사 옵션 편집창"
+    },
+    {
+      "Key": "BasicInformationTouchSettingsForm._applyButton",
+      "English": "APPLY",
+      "Vietnamese": "Áp dụng",
+      "Description": "기초 정보 수정 · RFID 설정 · OPC UA 설정에서 함께 사용하는 문구: APPLY"
+    },
+    {
+      "Key": "RfidTouchSettingsForm.$title",
+      "English": "RFID Touch Settings",
+      "Vietnamese": "RFID cài đặt Tiếp xúc",
+      "Description": "RFID 설정 팝업 · $title 표시 문구"
+    },
+    {
+      "Key": "RfidTouchSettingsForm._titleLabel",
+      "English": "RFID SETTINGS",
+      "Vietnamese": "RFID cài đặt ",
+      "Description": "RFID 설정 팝업 · _titleLabel 표시 문구"
+    },
+    {
+      "Key": "RfidTouchSettingsForm._subtitleLabel",
+      "English": "Touch-friendly address, I/O port, and read-mode setup",
+      "Vietnamese": "Địa chỉ tiếp xúc thân thiện.I/O bên trái và đọc phương thức cài đặt",
+      "Description": "RFID 설정 팝업 · _subtitleLabel 표시 문구"
+    },
+    {
+      "Key": "RfidTouchSettingsForm._ipTitle",
+      "English": "MASTER IP ADDRESS",
+      "Vietnamese": "Điều khiển địa chỉ IP",
+      "Description": "RFID 설정 팝업 · _ipTitle 표시 문구"
+    },
+    {
+      "Key": "RfidTouchSettingsForm._portTitle",
+      "English": "I/O PORT  ·  SELECT 1-4",
+      "Vietnamese": "I/O trạm  ·  Chọn 1-4",
+      "Description": "RFID 설정 팝업 · _portTitle 표시 문구"
+    },
+    {
+      "Key": "RfidTouchSettingsForm._validationLabel",
+      "English": "Touch an IP box, then use the keypad. Values are limited to 0-255.",
+      "Vietnamese": "Chạm hộp IP. Sau đó sử dụng bàn phím. Giá trị được giới hạn tới 0-255",
+      "Description": "RFID 설정 팝업 · _validationLabel 표시 문구"
+    },
+    {
+      "Key": "RfidTouchSettingsForm._validationLabel.State02",
+      "English": "The saved RFID address is not IPv4. Enter four IPv4 numbers.",
+      "Vietnamese": "Lưu  RFID địa chỉ không phải  IPv4. Đánh 4 số  IPv4 numbers.",
+      "Description": "RFID 설정 팝업 · _validationLabel 표시 문구"
+    },
+    {
+      "Key": "RfidTouchSettingsForm._validationLabel.State03",
+      "English": "Each IP number must be between 0 and 255.",
+      "Vietnamese": "Mối số IP cần phải giữa 0 và 255",
+      "Description": "RFID 설정 팝업 · _validationLabel 표시 문구"
+    },
+    {
+      "Key": "RfidTouchSettingsForm._validationLabel.State04",
+      "English": "Complete all four IP boxes with values from 0 to 255.",
+      "Vietnamese": "Hoàn thành tất cả 4 hộp IP với giá trị từ 0 đến 255",
+      "Description": "RFID 설정 팝업 · _validationLabel 표시 문구"
+    },
+    {
+      "Key": "RfidTouchSettingsForm._validationLabel.Text036",
+      "English": "Select an I/O port from 1 to 4.",
+      "Vietnamese": "Chọn I/O trạm từ 1 đến  4.",
+      "Description": "RFID 설정 · OPC UA 설정에서 함께 사용하는 문구: Select an I/O port from 1 to 4."
+    },
+    {
+      "Key": "RfidTouchSettingsForm._validationLabel.Text037",
+      "English": "Select AUTO or COMMAND read mode.",
+      "Vietnamese": "Chọn tự động hay mệnh lệnh phương thức đọc",
+      "Description": "RFID 설정 · OPC UA 설정에서 함께 사용하는 문구: Select AUTO or COMMAND read mode."
+    },
+    {
+      "Key": "RfidTouchSettingsForm._validationLabel.Text038",
+      "English": "Active and Standby OPC UA endpoints must be different.",
+      "Vietnamese": "Hoạt động hay chờ OPC UA điểm cuối cần phải khác nhau",
+      "Description": "RFID 설정 · OPC UA 설정에서 함께 사용하는 문구: Active and Standby OPC UA endpoints must be different."
+    },
+    {
+      "Key": "RfidTouchSettingsForm._validationLabel.Text039",
+      "English": "Standby endpoint must be a valid opc.tcp:// URL with a TCP port.",
+      "Vietnamese": "Chờ điểm cuối phải được hiển thị opc.tcp:// URL với 1 TCP trạm",
+      "Description": "RFID 설정 · OPC UA 설정에서 함께 사용하는 문구: Standby endpoint must be a valid opc.tcp:// URL with a TCP port."
+    },
+    {
+      "Key": "RfidTouchSettingsForm._readModeTitle",
+      "English": "RFID READ MODE",
+      "Vietnamese": "RFID phương thức đọc",
+      "Description": "RFID 설정 팝업 · _readModeTitle 표시 문구"
+    },
+    {
+      "Key": "RfidTouchSettingsForm._applyHelp",
+      "English": "APPLY saves all three RFID settings to settings.json.\r\n\r\nAUTO operation reconnects immediately with the new settings.",
+      "Vietnamese": "Áp dụng lưu tất cả 3 RFID cài đặt đến cái đặt.json.\nHoạt động tự động kết nối lại ngay lập tức với cài đặt mới",
+      "Description": "RFID 설정 팝업 · _applyHelp 표시 문구"
+    },
+    {
+      "Key": "RfidTouchSettingsForm._clearButton",
+      "English": "CLEAR",
+      "Vietnamese": "Rõ ràng",
+      "Description": "RFID 설정 · OPC UA 설정 · 터치 키보드에서 함께 사용하는 문구: CLEAR"
+    },
+    {
+      "Key": "RfidTouchSettingsForm._backspaceButton",
+      "English": "BACK",
+      "Vietnamese": "Trở lại",
+      "Description": "RFID 설정 · OPC UA 설정 · 터치 키보드에서 함께 사용하는 문구: BACK"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm.$title",
+      "English": "OPC UA Touch Settings",
+      "Vietnamese": "OPC UA cài đặt tiếp xúc",
+      "Description": "OPC UA 설정 팝업 · $title 표시 문구"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._titleLabel",
+      "English": "OPC UA SETTINGS",
+      "Vietnamese": "OPC UA cài đặt",
+      "Description": "OPC UA 설정 팝업 · _titleLabel 표시 문구"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._subtitleLabel",
+      "English": "Touch-friendly endpoint and connection setup",
+      "Vietnamese": " Tiếp xúc thân thiện điểm cuối và cài đặt kết nối",
+      "Description": "OPC UA 설정 팝업 · _subtitleLabel 표시 문구"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._ipTitle",
+      "English": "ACTIVE SERVER IP",
+      "Vietnamese": "Hoạt động máy chủ IP",
+      "Description": "OPC UA 설정 팝업 · _ipTitle 표시 문구"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._serverPortTitle",
+      "English": "ACTIVE TCP PORT  ·  1-65535",
+      "Vietnamese": "Hoạt động TCP trạm  ·  1-65535",
+      "Description": "OPC UA 설정 팝업 · _serverPortTitle 표시 문구"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._standbyIpTitle",
+      "English": "STANDBY SERVER IP  ·  OPTIONAL",
+      "Vietnamese": "Chờ máy chủ IP tùy ý",
+      "Description": "OPC UA 설정 팝업 · _standbyIpTitle 표시 문구"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._standbyPortTitle",
+      "English": "STANDBY TCP PORT  ·  1-65535",
+      "Vietnamese": "Chờ  TCP trạm  ·  1-65535",
+      "Description": "OPC UA 설정 팝업 · _standbyPortTitle 표시 문구"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._validationLabel.State01",
+      "English": "The saved OPC UA address is not IPv4. Enter four IPv4 numbers.",
+      "Vietnamese": "Lưu OPC UA địa chỉ không phải  IPv4. Nhấn 4 số IPv4 ",
+      "Description": "OPC UA 설정 팝업 · _validationLabel 표시 문구"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._validationLabel.State02",
+      "English": "Touch an IP box or TCP PORT, then use the numeric keypad.",
+      "Vietnamese": "Chạm hộp IP hoặc trạm TCP, sau đó sử dụng bàn phím số",
+      "Description": "OPC UA 설정 팝업 · _validationLabel 표시 문구"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._validationLabel.State03",
+      "English": "Tap LOGIN ID or PASSWORD to open the touch keyboard.",
+      "Vietnamese": "Gõ đăng nhập ID hoặc mật khẩu để mở chạm và bàn phím",
+      "Description": "OPC UA 설정 팝업 · _validationLabel 표시 문구"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._validationLabel.State04",
+      "English": "Enter the OPC UA login ID.",
+      "Vietnamese": "Gõ OPC UA đăng nhập ID.",
+      "Description": "OPC UA 설정 팝업 · _validationLabel 표시 문구"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._validationLabel.State05",
+      "English": "Enter the OPC UA password.",
+      "Vietnamese": "Đăng nhập mật khẩu OPC UA",
+      "Description": "OPC UA 설정 팝업 · _validationLabel 표시 문구"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._validationLabel.Text001",
+      "English": "Complete all four {0} IP boxes (0-255).",
+      "Vietnamese": "Hoàn thành tất cả 4 hộp IP với giá trị từ 0 đến 255 - {0}",
+      "Description": "OPC 서버 IP 입력 누락 · {0}=Active 또는 Standby"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._validationLabel.Text002",
+      "English": "Enter a {0} TCP port from 1 to 65535.",
+      "Vietnamese": "Nhấn {0} TCP trạm từ 1 đến 65535.",
+      "Description": "OPC 포트 입력 오류 · {0}=Active 또는 Standby"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._validationLabel.Text003",
+      "English": "Each IP number must be 0-255; TCP port must be 1-65535.",
+      "Vietnamese": "Mỗi số IP phải từ 0 đến 255, TCP trạm phải từ 1-65535.",
+      "Description": "OPC 숫자 입력 범위 안내"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._validationLabel.Text004",
+      "English": "Anonymous login selected. Login ID and password are not required.",
+      "Vietnamese": "Chọn đăng nhập ẩn danh. Đăng nhập IP và mật khẩu là không bắt buộc",
+      "Description": "OPC 익명 로그인 안내"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._credentialsTitle",
+      "English": "AUTHENTICATION",
+      "Vietnamese": "Xác thực",
+      "Description": "OPC UA 설정 팝업 · _credentialsTitle 표시 문구"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._anonymousButton",
+      "English": "ANONYMOUS",
+      "Vietnamese": "Ẩn danh",
+      "Description": "OPC UA 설정 팝업 · _anonymousButton 표시 문구"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._userNamePasswordButton",
+      "English": "ID / PASSWORD",
+      "Vietnamese": "ID/ Mật khẩu",
+      "Description": "OPC UA 설정 팝업 · _userNamePasswordButton 표시 문구"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._credentialsStateLabel",
+      "English": "LOCKED  ·  ANONYMOUS / NO LOGIN REQUIRED",
+      "Vietnamese": "Khóa. Ẩn danh/ không yêu cầu đăng nhập",
+      "Description": "OPC UA 설정 팝업 · _credentialsStateLabel 표시 문구"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._credentialsStateLabel.State01",
+      "English": "EDITABLE  ·  ID / PASSWORD LOGIN",
+      "Vietnamese": "Chỉnh sửa: ID/ Mật khẩu đăng nhập",
+      "Description": "OPC UA 설정의 ID·비밀번호 입력 가능 상태 안내"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._userIdLabel",
+      "English": "LOGIN ID",
+      "Vietnamese": "Đăng nhập ID",
+      "Description": "OPC UA 설정 · 터치 키보드에서 함께 사용하는 문구: LOGIN ID"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._passwordLabel",
+      "English": "PASSWORD",
+      "Vietnamese": "Mật khẩu",
+      "Description": "OPC UA 설정 · 터치 키보드에서 함께 사용하는 문구: PASSWORD"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._showPasswordButton.State01",
+      "English": "SHOW",
+      "Vietnamese": "trình bày",
+      "Description": "비밀번호 표시 버튼"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._showPasswordButton.State02",
+      "English": "HIDE",
+      "Vietnamese": "Ẩn",
+      "Description": "비밀번호 숨김 버튼"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._enabledTitle",
+      "English": "OPC UA CONNECTION",
+      "Vietnamese": "OPC UA kết nối",
+      "Description": "OPC UA 설정 팝업 · _enabledTitle 표시 문구"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._enabledButton",
+      "English": "ENABLED",
+      "Vietnamese": "Cho phép",
+      "Description": "OPC UA 설정 팝업 · _enabledButton 표시 문구"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._disabledButton",
+      "English": "DISABLED",
+      "Vietnamese": "Không cho phép",
+      "Description": "OPC UA 설정 팝업 · _disabledButton 표시 문구"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._derivedNodeIdHelp",
+      "English": "Node ID is generated from LINE + MACHINE + ROBOT.\r\nExample: ns=2;s=RS01.MC01.A",
+      "Vietnamese": "Nốt mạng ID là tạo ra từ chuyền+máy+người máy\nVí dụ: ns=2;s=RS01.MC01.A",
+      "Description": "OPC UA 설정 팝업 · _derivedNodeIdHelp 표시 문구"
+    },
+    {
+      "Key": "InspectionOptionsFileEditorForm.$title",
+      "English": "MDRS Inspection Options",
+      "Vietnamese": "MDRS phương án kiểm tra",
+      "Description": "검사 옵션 JSON 편집 팝업 · $title 표시 문구"
+    },
+    {
+      "Key": "InspectionOptionsFileEditorForm._subtitleLabel",
+      "English": "Robot, model, size, side and issue type configuration",
+      "Vietnamese": ".Người máy, Mã hàng, kích cỡ và loại vấn đề cấu hình",
+      "Description": "검사 옵션 JSON 편집 팝업 · _subtitleLabel 표시 문구"
+    },
+    {
+      "Key": "InspectionOptionsFileEditorForm._statusLabel",
+      "English": "SAVE FILE / Ctrl+S validates and applies changes immediately. Existing valid selections are kept; removed choices must be selected again. CANCEL leaves the file unchanged.",
+      "Vietnamese": "Lưu tài liệu / Ctrl+S phê chuẩn và áp dụng thay đổi lập tức\nlựa chọn hiện hành hợp lệ và giữ, gỡ bỏ lựa chọn phải được chọn lại. Xóa dữ liệu không thể thay đổi",
+      "Description": "검사 옵션 JSON 편집 팝업 · _statusLabel 표시 문구"
+    },
+    {
+      "Key": "InspectionOptionsFileEditorForm._statusLabel.State01",
+      "English": "Unable to read the file. {0}",
+      "Vietnamese": "Không thể đọc tài liệu - {0}",
+      "Description": "검사 옵션 JSON 편집 팝업 · _statusLabel 표시 문구"
+    },
+    {
+      "Key": "InspectionOptionsFileEditorForm._statusLabel.State02",
+      "English": "Default configuration is read-only. Edit Config/inspection-options.json instead.",
+      "Vietnamese": "Mặc định cấu hình là chỉ có thể đọc., Chỉnh sửa cấu hình/ kiểm tra phương án.json thay thế",
+      "Description": "검사 옵션 JSON 편집 팝업 · _statusLabel 표시 문구"
+    },
+    {
+      "Key": "InspectionOptionsFileEditorForm._statusLabel.State03",
+      "English": "Unable to save the file. {0}",
+      "Vietnamese": "Không thể lưu dữ liệu - {0}",
+      "Description": "검사 옵션 JSON 편집 팝업 · _statusLabel 표시 문구"
+    },
+    {
+      "Key": "InspectionOptionsFileEditorForm._statusLabel.State04",
+      "English": "Defaults loaded. Press SAVE FILE to apply.",
+      "Vietnamese": "Mặc định tải. Nhấn lưu dữ liệu để áp dụng",
+      "Description": "기본 옵션 불러오기 완료 안내"
+    },
+    {
+      "Key": "InspectionOptionsFileEditorForm._saveButton",
+      "English": "SAVE FILE",
+      "Vietnamese": "Lưu dữ liệu",
+      "Description": "검사 옵션 JSON 편집 팝업 · _saveButton 표시 문구"
+    },
+    {
+      "Key": "TouchKeyboardForm.$title",
+      "English": "MDRS Touch Keyboard",
+      "Vietnamese": "MDRS chạm bàn phím",
+      "Description": "터치 키보드·비밀번호 입력 팝업 · $title 표시 문구"
+    },
+    {
+      "Key": "TouchKeyboardForm._titleLabel",
+      "English": "ENTER TEXT",
+      "Vietnamese": "Nhấn chữ",
+      "Description": "터치 키보드·비밀번호 입력 팝업 · _titleLabel 표시 문구"
+    },
+    {
+      "Key": "TouchKeyboardForm._titleLabel.State01",
+      "English": "SETTINGS PASSWORD",
+      "Vietnamese": "Cái đặt mật khẩu",
+      "Description": "설정 접근 비밀번호 제목"
+    },
+    {
+      "Key": "TouchKeyboardForm._titleLabel.Shift1Start",
+      "English": "SHIFT 1 START",
+      "Vietnamese": "Bắt đầu ca 1",
+      "Description": "숫자 키패드 · 1쉬프트 시작 시각 입력 제목"
+    },
+    {
+      "Key": "TouchKeyboardForm._titleLabel.Shift2Start",
+      "English": "SHIFT 2 START",
+      "Vietnamese": "Bắt đầu ca 2",
+      "Description": "숫자 키패드 · 2쉬프트 시작 시각 입력 제목"
+    },
+    {
+      "Key": "TouchKeyboardForm._validationLabel.ShiftTimeHint",
+      "English": "Enter four digits in 24-hour time (HHMM).",
+      "Vietnamese": "Nhập bốn chữ số theo giờ 24 giờ (HHMM).",
+      "Description": "숫자 키패드 · 시각 입력 형식 안내"
+    },
+    {
+      "Key": "TouchKeyboardForm._validationLabel.InvalidShiftTime",
+      "English": "Enter a valid time in HHMM format.",
+      "Vietnamese": "Nhập giờ hợp lệ theo định dạng HHMM.",
+      "Description": "숫자 키패드 · 잘못된 시각 안내"
+    },
+    {
+      "Key": "TouchKeyboardForm._validationLabel.ShiftOrder",
+      "English": "SHIFT 1 must start before SHIFT 2.",
+      "Vietnamese": "Ca 1 phải bắt đầu trước ca 2.",
+      "Description": "숫자 키패드 · 1쉬프트 시작은 2쉬프트 시작보다 빨라야 함"
+    },
+    {
+      "Key": "TouchKeyboardForm._validationLabel.State01",
+      "English": "Enter password to access system settings.",
+      "Vietnamese": "Nhấn mật khẩu để chấp nhận cài đặt hệ thống",
+      "Description": "설정 비밀번호 입력 안내"
+    },
+    {
+      "Key": "TouchKeyboardForm._validationLabel.State02",
+      "English": "Incorrect password. Please try again.",
+      "Vietnamese": "Mật khẩu không chính xác, Vui lòng thử lại",
+      "Description": "잘못된 설정 비밀번호 안내"
+    },
+    {
+      "Key": "TouchKeyboardForm._validationLabel.Text006",
+      "English": "Maximum {0} {1}.",
+      "Vietnamese": "Tối đa {0} {1}.",
+      "Description": "터치 입력 길이 제한 · {0}=최대 길이, {1}=digits 또는 characters"
+    },
+    {
+      "Key": "TouchKeyboardForm._validationLabel.Text007",
+      "English": "Enter exactly {0} digits.",
+      "Vietnamese": "Nhấn chính xác {0} con số",
+      "Description": "터치 비밀번호 입력 자릿수 안내"
+    },
+    {
+      "Key": "TouchKeyboardForm._validationLabel.Text008",
+      "English": "Enter at most {0} digits.",
+      "Vietnamese": "Nhấn hầu hết {0} con số",
+      "Description": "터치 숫자 입력 최대 자릿수"
+    },
+    {
+      "Key": "TouchKeyboardForm._validationLabel.Text009",
+      "English": "Required: 1-99. Saved as two digits (1 -> 01).",
+      "Vietnamese": "Yêu cầu: 1-99. Lưu lại như 2 con số (1 -> 01).",
+      "Description": "Workstation ID 숫자 입력 안내"
+    },
+    {
+      "Key": "TouchKeyboardForm._validationLabel.Text010",
+      "English": "Required: 1-99. Maximum 2 digits.",
+      "Vietnamese": "Yêu cầu : 1-99. Tối đa 2 con số",
+      "Description": "라인·머신 숫자 입력 안내"
+    },
+    {
+      "Key": "TouchKeyboardForm._validationLabel.Text011",
+      "English": "Required: 1-64 characters.",
+      "Vietnamese": "Yêu cầu : 1-64 ký tự",
+      "Description": "공정명 길이 안내"
+    },
+    {
+      "Key": "TouchKeyboardForm._spaceButton",
+      "English": "SPACE",
+      "Vietnamese": "Khoảng cách",
+      "Description": "터치 키보드·비밀번호 입력 팝업 · _spaceButton 표시 문구"
+    },
+    {
+      "Key": "Messages.Caption.State01",
+      "English": "MDRS - Reset Defaults",
+      "Vietnamese": "MDRS - Mặc định thiết lập lại",
+      "Description": "초기화 확인 팝업 제목"
+    },
+    {
+      "Key": "Messages.Body",
+      "English": "Reset {0} to defaults?",
+      "Vietnamese": "thiết lập lại {0} đến mặc định?",
+      "Description": "초기화 확인 질문 · {0}=설정 항목"
+    },
+    {
+      "Key": "Messages.Body.State01",
+      "English": "Reset {0} to defaults?\r\n{1}",
+      "Vietnamese": "thiết lập lại  {0} mặc định?\n{1}",
+      "Description": "초기화 확인 질문 · {0}=항목, {1}=범위 안내"
+    },
+    {
+      "Key": "Messages.Body.State02",
+      "English": "Invalid SettingsPassword. Set four digits in Config/settings.json and restart MDRS.",
+      "Vietnamese": "Vô hiệu cài đặt mật khẩu, Cài đặt 4 chữ số trong cấu hình/ cài đặt.Json và khởi động lại MDRS.",
+      "Description": "설정 비밀번호 형식 오류 안내"
+    },
+    {
+      "Key": "Messages.Body.State03",
+      "English": "The file was saved, but the screen could not be updated. Restart MDRS to load it.\r\n{0}",
+      "Vietnamese": "Dữ liệu có thể lưu, nhưng màn hình không thể cập nhật,khởi động lại  MDRS để tải dữ liệu\n{0}",
+      "Description": "옵션 저장 후 화면 적용 실패 · {0}=오류 상세"
+    },
+    {
+      "Key": "Messages.Body.State04",
+      "English": "Unable to open the {0} folder.\r\n{1}\r\n\r\n{2}",
+      "Vietnamese": "Không thể mở {0} thư mục.\n{1}\n\n{2}",
+      "Description": "폴더 열기 실패 · {0}=폴더 구분, {1}=경로, {2}=오류 상세"
+    },
+    {
+      "Key": "Messages.Body.ClickOnceUpdateLaunchFailed",
+      "English": "Could not start the update. Open MDRS again and retry.",
+      "Vietnamese": "Không thể bắt đầu cập nhật. Hãy mở lại MDRS và thử lại.",
+      "Description": "ClickOnce 업데이트 실행에 실패했을 때 안내"
+    },
+    {
+      "Key": "RfidErrorForm._messageLabel.TagError",
+      "English": "RFID TAG ERROR",
+      "Vietnamese": "RFID TAG ERROR",
+      "Description": "RFID 형식 또는 등록 범위 오류 팝업"
+    },
+    {
+      "Key": "EmergencyStopConfirmationForm._questionLabel.LoadingStop",
+      "English": "Stop loading products on\r\nLine {0}, Machine {1}?",
+      "Vietnamese": "Dừng nạp sản phẩm vào\r\nmáy {1}, chuyền {0}?",
+      "Description": "제품 투입 차단 확인창 · {0}=라인 번호, {1}=머신 번호"
+    },
+    {
+      "Key": "EmergencyStopConfirmationForm._requestLabel.LoadingStop",
+      "English": "The current job will continue. No new products will be loaded.",
+      "Vietnamese": "Công việc hiện tại vẫn tiếp tục. Máy sẽ không nhận thêm sản phẩm.",
+      "Description": "제품 투입 차단 확인창 · 진행 중인 작업은 계속된다는 안내"
+    },
+    {
+      "Key": "EmergencyStopConfirmationForm._confirmButton",
+      "English": "CONFIRM",
+      "Vietnamese": "Xác nhận",
+      "Description": "제품 투입 차단 확인창의 확인 버튼"
+    },
+    {
+      "Key": "ClickOnceUpdateForm._titleLabel",
+      "English": "UPDATE AVAILABLE",
+      "Vietnamese": "CÓ BẢN CẬP NHẬT",
+      "Description": "MDRS 시작 후 새 버전 안내 팝업 제목"
+    },
+    {
+      "Key": "ClickOnceUpdateForm._messageLabel",
+      "English": "MDRS v{0} is ready to install.\r\nMDRS will close and reopen to update.",
+      "Vietnamese": "Đã có bản MDRS v{0}.\r\nMDRS sẽ đóng rồi mở lại để cập nhật.",
+      "Description": "MDRS 시작 후 새 버전 안내 · {0}=표시 버전"
+    },
+    {
+      "Key": "ClickOnceUpdateForm._laterButton",
+      "English": "LATER",
+      "Vietnamese": "ĐỂ SAU",
+      "Description": "이번 실행에서 업데이트 알림 닫기"
+    },
+    {
+      "Key": "ClickOnceUpdateForm._updateButton",
+      "English": "UPDATE",
+      "Vietnamese": "CẬP NHẬT",
+      "Description": "MDRS를 정상 종료하고 ClickOnce 업데이트 실행"
+    },
+    {
+      "Key": "ProductionDashboardForm._heading",
+      "English": "MDRS | TODAY’S PRODUCTION STATUS",
+      "Vietnamese": "MDRS | TÌNH HÌNH SẢN XUẤT HÔM NAY",
+      "Description": "생산·불량 현황판 상단 제목"
+    },
+    {
+      "Key": "ProductionDashboardForm._totalTab",
+      "English": "TOTAL",
+      "Vietnamese": "TỔNG",
+      "Description": "생산·불량 현황판 전체 모델 탭"
+    },
+    {
+      "Key": "ProductionDashboardForm._status.Loading",
+      "English": "LOADING PRODUCTION DATA…",
+      "Vietnamese": "ĐANG TẢI DỮ LIỆU…",
+      "Description": "생산·불량 현황판 자료 불러오는 중"
+    },
+    {
+      "Key": "ProductionDashboardForm._status.Empty",
+      "English": "NO SAVES IN THESE SHIFTS",
+      "Vietnamese": "CHƯA CÓ LƯỢT KIỂM TRA",
+      "Description": "생산·불량 현황판에 저장 내역이 없을 때"
+    },
+    {
+      "Key": "ProductionDashboardForm._status.Unavailable",
+      "English": "PRODUCTION DATA UNAVAILABLE",
+      "Vietnamese": "KHÔNG THỂ TẢI DỮ LIỆU",
+      "Description": "생산·불량 현황판 자료를 읽을 수 없을 때"
+    },
+    {
+      "Key": "ProductionDashboardForm._shift1Heading",
+      "English": "SHIFT 1    06:00 – 14:00",
+      "Vietnamese": "CA 1    06:00 – 14:00",
+      "Description": "생산·불량 현황판 1교대 제목"
+    },
+    {
+      "Key": "ProductionDashboardForm._shift2Heading",
+      "English": "SHIFT 2    14:00 – 22:00",
+      "Vietnamese": "CA 2    14:00 – 22:00",
+      "Description": "생산·불량 현황판 2교대 제목"
+    },
+    {
+      "Key": "ProductionDashboardForm.Grid.Result",
+      "English": "RESULT",
+      "Vietnamese": "KẾT QUẢ",
+      "Description": "생산·불량 현황판 항목 열 제목"
+    },
+    {
+      "Key": "ProductionDashboardForm.Grid.LeftShoe",
+      "English": "LEFT SHOE",
+      "Vietnamese": "GIÀY TRÁI",
+      "Description": "생산 현황판의 사이즈별 왼쪽 신발 검사 수량"
+    },
+    {
+      "Key": "ProductionDashboardForm.Grid.RightShoe",
+      "English": "RIGHT SHOE",
+      "Vietnamese": "GIÀY PHẢI",
+      "Description": "생산 현황판의 사이즈별 오른쪽 신발 검사 수량"
+    },
+    {
+      "Key": "ProductionDashboardForm.Grid.Pass",
+      "English": "PASS",
+      "Vietnamese": "ĐẠT",
+      "Description": "생산·불량 현황판 양품 수량 행 제목"
+    },
+    {
+      "Key": "ProductionDashboardForm.Grid.Defective",
+      "English": "DEFECTIVE",
+      "Vietnamese": "CÓ LỖI",
+      "Description": "생산·불량 현황판 불량 수량 행 제목"
+    },
+    {
+      "Key": "ProductionDashboardForm.Grid.DefectRate",
+      "English": "DEFECT RATE",
+      "Vietnamese": "TỶ LỆ LỖI",
+      "Description": "생산·불량 현황판 사이즈별 불량률 행 제목"
+    },
+    {
+      "Key": "ProductionDashboardForm.Grid.Unknown",
+      "English": "ISSUE {0} ({1})",
+      "Vietnamese": "LỖI {0} ({1})",
+      "Description": "생산·불량 현황판에 설정에서 삭제된 불량 표시 · {0}=코드, {1}=모델"
+    },
+    {
+      "Key": "SettingsForm._mesTitle",
+      "English": "DB Server",
+      "Vietnamese": "DB Server",
+      "Description": "기본 정보의 DB Server 제목"
+    },
+    {
+      "Key": "SettingsForm._mesConnectionTitle",
+      "English": "DB Server",
+      "Vietnamese": "DB Server",
+      "Description": "DB Server 설정 항목 제목"
+    },
+    {
+      "Key": "SettingsForm._editMesButton",
+      "English": "EDIT",
+      "Vietnamese": "Chỉnh sửa",
+      "Description": "DB Server 설정 편집 버튼"
+    },
+    {
+      "Key": "MesSettingsForm.$title",
+      "English": "MDRS DB Server Connection",
+      "Vietnamese": "Kết nối DB Server của MDRS",
+      "Description": "DB Server 연결 설정"
+    },
+    {
+      "Key": "MesSettingsForm._serverLabel",
+      "English": "SQL server",
+      "Vietnamese": "Máy chủ SQL",
+      "Description": "DB Server 연결 설정"
+    },
+    {
+      "Key": "MesSettingsForm._portLabel",
+      "English": "Port",
+      "Vietnamese": "Cổng",
+      "Description": "DB Server 연결 설정"
+    },
+    {
+      "Key": "MesSettingsForm._databaseLabel",
+      "English": "Database",
+      "Vietnamese": "Cơ sở dữ liệu",
+      "Description": "DB Server 연결 설정"
+    },
+    {
+      "Key": "MesSettingsForm._userIdLabel",
+      "English": "User ID",
+      "Vietnamese": "Tên đăng nhập",
+      "Description": "DB Server 연결 설정"
+    },
+    {
+      "Key": "MesSettingsForm._passwordLabel",
+      "English": "Password",
+      "Vietnamese": "Mật khẩu",
+      "Description": "DB Server 연결 설정"
+    },
+    {
+      "Key": "MesSettingsForm._trustCertificate",
+      "English": "Trust server certificate",
+      "Vietnamese": "Tin cậy chứng chỉ máy chủ",
+      "Description": "DB Server 연결 설정"
+    },
+    {
+      "Key": "MesSettingsForm._test",
+      "English": "TEST CONNECTION",
+      "Vietnamese": "KIỂM TRA KẾT NỐI",
+      "Description": "DB Server 연결 설정"
+    },
+    {
+      "Key": "MesSettingsForm._apply",
+      "English": "APPLY",
+      "Vietnamese": "ÁP DỤNG",
+      "Description": "DB Server 연결 설정"
+    },
+    {
+      "Key": "MesSettingsForm._cancel",
+      "English": "CANCEL",
+      "Vietnamese": "HỦY",
+      "Description": "DB Server 연결 설정"
+    },
+    {
+      "Key": "MesSettingsForm._status.Missing",
+      "English": "Enter a server, database, user ID, and password.",
+      "Vietnamese": "Nhập máy chủ, cơ sở dữ liệu, tên đăng nhập và mật khẩu.",
+      "Description": "DB Server 연결 설정"
+    },
+    {
+      "Key": "MesSettingsForm._status.Checking",
+      "English": "Checking connection…",
+      "Vietnamese": "Đang kiểm tra kết nối…",
+      "Description": "DB Server 연결 설정"
+    },
+    {
+      "Key": "MesSettingsForm._status.Success",
+      "English": "DB Server connection succeeded.",
+      "Vietnamese": "Kết nối DB Server thành công.",
+      "Description": "DB Server 연결 설정"
+    },
+    {
+      "Key": "MesSettingsForm._status.Failed",
+      "English": "DB Server connection failed. Check the connection settings.",
+      "Vietnamese": "Kết nối DB Server thất bại. Hãy kiểm tra cài đặt kết nối.",
+      "Description": "DB Server 연결 설정"
+    },
+    {
+      "Key": "MainForm._titleLabel",
+      "English": "MDRS  |  MACHINE DEFECT REPORTING SYSTEM",
+      "Vietnamese": "MDRS | HỆ THỐNG BÁO CÁO LỖI MÁY",
+      "Description": "메인 화면 제목"
+    },
+    {
+      "Key": "MainForm._feedback.MdrsModelSaved",
+      "English": "PRODUCTION MODEL SAVED - {0}",
+      "Vietnamese": "ĐÃ LƯU MẪU SẢN XUẤT - {0}",
+      "Description": "생산 모델 선택 저장"
+    },
+    {
+      "Key": "MainForm._feedback.MdrsSelect",
+      "English": "Select MODEL, SIZE, SIDE, and ISSUE TYPE.",
+      "Vietnamese": "Chọn MẪU, CỠ, BÊN và LOẠI LỖI.",
+      "Description": "불량 입력 안내"
+    },
+    {
+      "Key": "MainForm._feedback.MdrsSaved",
+      "English": "SAVED - DB Server",
+      "Vietnamese": "ĐÃ LƯU - DB Server",
+      "Description": "DB Server 저장 완료 안내"
+    },
+    {
+      "Key": "MainForm._feedback.MdrsFailure",
+      "English": "SAVE FAILED - {0}",
+      "Vietnamese": "LƯU THẤT BẠI - {0}",
+      "Description": "DB Server 저장 실패 안내"
+    }
+  ]
+}

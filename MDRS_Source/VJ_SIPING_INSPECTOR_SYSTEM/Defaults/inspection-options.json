@@ -1,0 +1,260 @@
+{
+  "RobotMappings": [
+    {
+      "Display": "A",
+      "Protocol": "A_"
+    },
+    {
+      "Display": "B",
+      "Protocol": "B_"
+    }
+  ],
+  "ModelMappings": [
+    {
+      "Display": "FREE3.0",
+      "Protocol": "FREE30____"
+    },
+    {
+      "Display": "FREE5.0",
+      "Protocol": "FREE50____"
+    }
+  ],
+  "SizeMappings": [
+    {
+      "Display": "3T",
+      "Protocol": "M03T"
+    },
+    {
+      "Display": "4",
+      "Protocol": "M04_"
+    },
+    {
+      "Display": "4T",
+      "Protocol": "M04T"
+    },
+    {
+      "Display": "5",
+      "Protocol": "M05_"
+    },
+    {
+      "Display": "5T",
+      "Protocol": "M05T"
+    },
+    {
+      "Display": "6",
+      "Protocol": "M06_"
+    },
+    {
+      "Display": "6T",
+      "Protocol": "M06T"
+    },
+    {
+      "Display": "7",
+      "Protocol": "M07_"
+    },
+    {
+      "Display": "7T",
+      "Protocol": "M07T"
+    },
+    {
+      "Display": "8",
+      "Protocol": "M08_"
+    },
+    {
+      "Display": "8T",
+      "Protocol": "M08T"
+    },
+    {
+      "Display": "9",
+      "Protocol": "M09_"
+    },
+    {
+      "Display": "9T",
+      "Protocol": "M09T"
+    },
+    {
+      "Display": "10",
+      "Protocol": "M10_"
+    },
+    {
+      "Display": "10T",
+      "Protocol": "M10T"
+    },
+    {
+      "Display": "11",
+      "Protocol": "M11_"
+    },
+    {
+      "Display": "11T",
+      "Protocol": "M11T"
+    },
+    {
+      "Display": "12",
+      "Protocol": "M12_"
+    },
+    {
+      "Display": "12T",
+      "Protocol": "M12T"
+    },
+    {
+      "Display": "13",
+      "Protocol": "M13_"
+    },
+    {
+      "Display": "14",
+      "Protocol": "M14_"
+    },
+    {
+      "Display": "15",
+      "Protocol": "M15_"
+    }
+  ],
+  "SideMappings": [
+    {
+      "Display": "L",
+      "Protocol": "L_"
+    },
+    {
+      "Display": "R",
+      "Protocol": "R_"
+    }
+  ],
+  "IssueTypes": [
+    {
+      "Code": 1,
+      "Name": "Uneven lines",
+      "NameVi": "Đường cắt không đều",
+      "IsPass": false,
+      "IsActive": true,
+      "Model": "FREE30____"
+    },
+    {
+      "Code": 2,
+      "Name": "Ragged cut(Cutting residue)",
+      "NameVi": "Vết cắt xơ (còn vật liệu thừa)",
+      "IsPass": false,
+      "IsActive": true,
+      "Model": "FREE30____"
+    },
+    {
+      "Code": 3,
+      "Name": "Incomplete V-cut",
+      "NameVi": "Cắt chữ V chưa hoàn chỉnh",
+      "IsPass": false,
+      "IsActive": true,
+      "Model": "FREE30____"
+    },
+    {
+      "Code": 4,
+      "Name": "Serrated Cut",
+      "NameVi": "Vết cắt răng cưa",
+      "IsPass": false,
+      "IsActive": true,
+      "Model": "FREE30____"
+    },
+    {
+      "Code": 5,
+      "Name": "Overcut",
+      "NameVi": "Cắt quá mức",
+      "IsPass": false,
+      "IsActive": true,
+      "Model": "FREE30____"
+    },
+    {
+      "Code": 6,
+      "Name": "Knit fraying",
+      "NameVi": "Vải dệt kim bị tưa",
+      "IsPass": false,
+      "IsActive": true,
+      "Model": "FREE30____"
+    },
+    {
+      "Code": 7,
+      "Name": "Knit surface roughness",
+      "NameVi": "Bề mặt vải dệt kim sần sùi",
+      "IsPass": false,
+      "IsActive": true,
+      "Model": "FREE30____"
+    },
+    {
+      "Code": 8,
+      "Name": "Rat hole",
+      "NameVi": "Lỗ thủng",
+      "IsPass": false,
+      "IsActive": true,
+      "Model": "FREE30____"
+    },
+    {
+      "Code": 9,
+      "Name": "Positioning",
+      "NameVi": "Sai vị trí",
+      "IsPass": false,
+      "IsActive": false,
+      "Model": "FREE30____"
+    },
+    {
+      "Code": 10,
+      "Name": "Cut height",
+      "NameVi": "Sai chiều cao vết cắt",
+      "IsPass": false,
+      "IsActive": false,
+      "Model": "FREE30____"
+    },
+    {
+      "Code": 1,
+      "Name": "Uneven lines",
+      "NameVi": "Đường cắt không đều",
+      "IsPass": false,
+      "IsActive": true,
+      "Model": "FREE50____"
+    },
+    {
+      "Code": 2,
+      "Name": "Serrated edge",
+      "NameVi": "Mép cắt răng cưa",
+      "IsPass": false,
+      "IsActive": true,
+      "Model": "FREE50____"
+    },
+    {
+      "Code": 3,
+      "Name": "Burr",
+      "NameVi": "Ba via",
+      "IsPass": false,
+      "IsActive": true,
+      "Model": "FREE50____"
+    },
+    {
+      "Code": 4,
+      "Name": "Line wavy on outsole",
+      "NameVi": "Đường cắt gợn sóng trên đế ngoài",
+      "IsPass": false,
+      "IsActive": true,
+      "Model": "FREE50____"
+    },
+    {
+      "Code": 5,
+      "Name": "Positioning",
+      "NameVi": "Sai vị trí",
+      "IsPass": false,
+      "IsActive": false,
+      "Model": "FREE50____"
+    },
+    {
+      "Code": 6,
+      "Name": "Cut height",
+      "NameVi": "Sai chiều cao vết cắt",
+      "IsPass": false,
+      "IsActive": false,
+      "Model": "FREE50____"
+    },
+    {
+      "Code": 7,
+      "Name": "Expose uncut issue",
+      "NameVi": "Lộ phần chưa cắt",
+      "IsPass": false,
+      "IsActive": true,
+      "Model": "FREE50____"
+    }
+  ]
+}

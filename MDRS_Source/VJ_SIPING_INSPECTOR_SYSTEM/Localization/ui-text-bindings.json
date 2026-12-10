@@ -1,0 +1,1679 @@
+{
+  "Bindings": [
+    {
+      "Key": "RfidErrorForm._messageLabel.TagError",
+      "TextKey": "RfidErrorForm._messageLabel.TagError",
+      "Source": "RFID TAG ERROR"
+    },
+    {
+      "Key": "MainForm._modeDisplay",
+      "TextKey": "MainForm._modeDisplay",
+      "Source": "MODE: MANUAL"
+    },
+    {
+      "Key": "MainForm._modeDisplay.State01",
+      "TextKey": "MainForm._modeDisplay.State01",
+      "Source": "MODE: AUTO"
+    },
+    {
+      "Key": "MainForm._opcStatus.State01",
+      "TextKey": "MainForm._opcStatus.State01",
+      "Source": "OPC CHECK"
+    },
+    {
+      "Key": "MainForm._opcStatus.State04",
+      "TextKey": "MainForm._opcStatus.State04",
+      "Source": "OPC OFF"
+    },
+    {
+      "Key": "MainForm._rfidStatus.State01",
+      "TextKey": "MainForm._rfidStatus.State01",
+      "Source": "RFID OFF"
+    },
+    {
+      "Key": "MainForm._rfidStatus.State02",
+      "TextKey": "MainForm._rfidStatus.State02",
+      "Source": "RFID CHECK"
+    },
+    {
+      "Key": "MainForm._rfidStatus.State03",
+      "TextKey": "MainForm._rfidStatus.State03",
+      "Source": "RFID READ"
+    },
+    {
+      "Key": "MainForm._settingsButton",
+      "TextKey": "MainForm._settingsButton",
+      "Source": "SETTING"
+    },
+    {
+      "Key": "MainForm._processTitle",
+      "TextKey": "MainForm._processTitle",
+      "Source": "PROC."
+    },
+    {
+      "Key": "MainForm._lineGroupTitle",
+      "TextKey": "MainForm._lineGroupTitle",
+      "Source": "LINE"
+    },
+    {
+      "Key": "MainForm._machineGroupTitle",
+      "TextKey": "MainForm._machineGroupTitle",
+      "Source": "MACHINE"
+    },
+    {
+      "Key": "MainForm._totalCountTitle",
+      "TextKey": "MainForm._totalCountTitle",
+      "Source": "TOTAL\r\nCOUNT"
+    },
+    {
+      "Key": "MainForm._lastIdTitle",
+      "TextKey": "MainForm._lastIdTitle",
+      "Source": "LAST ID"
+    },
+    {
+      "Key": "MainForm._seasonTitle",
+      "TextKey": "MainForm._seasonTitle",
+      "Source": "SEASON"
+    },
+    {
+      "Key": "MainForm._colorCodeTitle",
+      "TextKey": "MainForm._colorCodeTitle",
+      "Source": "COLOR"
+    },
+    {
+      "Key": "MainForm._progressTitle",
+      "TextKey": "MainForm._progressTitle",
+      "Source": "PROGRESS"
+    },
+    {
+      "Key": "MainForm.TagWaiting",
+      "TextKey": "MainForm.TagWaiting",
+      "Source": "WAIT"
+    },
+    {
+      "Key": "MainForm._robotStatus",
+      "TextKey": "MainForm._robotStatus",
+      "Source": "LOCKED"
+    },
+    {
+      "Key": "MainForm._robotStatus.State01",
+      "TextKey": "MainForm._robotStatus.State01",
+      "Source": "SELECT NOW"
+    },
+    {
+      "Key": "MainForm._robotStatus.State02",
+      "TextKey": "MainForm._robotStatus.State02",
+      "Source": "DONE"
+    },
+    {
+      "Key": "MainForm._robotStatus.State03",
+      "TextKey": "MainForm._robotStatus.State03",
+      "Source": "RFID WAIT"
+    },
+    {
+      "Key": "MainForm._modelTitle",
+      "TextKey": "MainForm._modelTitle",
+      "Source": "MODEL"
+    },
+    {
+      "Key": "MainForm._modelStatus",
+      "TextKey": "MainForm._robotStatus",
+      "Source": "LOCKED"
+    },
+    {
+      "Key": "MainForm._modelStatus.State01",
+      "TextKey": "MainForm._robotStatus.State01",
+      "Source": "SELECT NOW"
+    },
+    {
+      "Key": "MainForm._modelStatus.State02",
+      "TextKey": "MainForm._robotStatus.State02",
+      "Source": "DONE"
+    },
+    {
+      "Key": "MainForm._modelStatus.State03",
+      "TextKey": "MainForm._robotStatus.State03",
+      "Source": "RFID WAIT"
+    },
+    {
+      "Key": "MainForm._sizeTitle",
+      "TextKey": "MainForm._sizeTitle",
+      "Source": "SIZE"
+    },
+    {
+      "Key": "MainForm._sizeStatus",
+      "TextKey": "MainForm._robotStatus",
+      "Source": "LOCKED"
+    },
+    {
+      "Key": "MainForm._sizeStatus.State01",
+      "TextKey": "MainForm._robotStatus.State01",
+      "Source": "SELECT NOW"
+    },
+    {
+      "Key": "MainForm._sizeStatus.State02",
+      "TextKey": "MainForm._robotStatus.State02",
+      "Source": "DONE"
+    },
+    {
+      "Key": "MainForm._sizeStatus.State03",
+      "TextKey": "MainForm._robotStatus.State03",
+      "Source": "RFID WAIT"
+    },
+    {
+      "Key": "MainForm._sideTitle",
+      "TextKey": "MainForm._sideTitle",
+      "Source": "SIDE"
+    },
+    {
+      "Key": "MainForm._sideStatus",
+      "TextKey": "MainForm._robotStatus",
+      "Source": "LOCKED"
+    },
+    {
+      "Key": "MainForm._sideStatus.State01",
+      "TextKey": "MainForm._robotStatus.State01",
+      "Source": "SELECT NOW"
+    },
+    {
+      "Key": "MainForm._sideStatus.State02",
+      "TextKey": "MainForm._robotStatus.State02",
+      "Source": "DONE"
+    },
+    {
+      "Key": "MainForm._sideStatus.State03",
+      "TextKey": "MainForm._robotStatus.State03",
+      "Source": "RFID WAIT"
+    },
+    {
+      "Key": "MainForm._issueTitle",
+      "TextKey": "MainForm._issueTitle",
+      "Source": "ISSUE TYPE"
+    },
+    {
+      "Key": "MainForm._issueCount",
+      "TextKey": "MainForm._issueCount",
+      "Source": "SELECTED  {0}/3"
+    },
+    {
+      "Key": "MainForm._issueStepStatus",
+      "TextKey": "MainForm._robotStatus",
+      "Source": "LOCKED"
+    },
+    {
+      "Key": "MainForm._issueStepStatus.State01",
+      "TextKey": "MainForm._robotStatus.State01",
+      "Source": "SELECT NOW"
+    },
+    {
+      "Key": "MainForm._issueStepStatus.State02",
+      "TextKey": "MainForm._robotStatus.State02",
+      "Source": "DONE"
+    },
+    {
+      "Key": "MainForm._issueStepStatus.State03",
+      "TextKey": "MainForm._robotStatus.State03",
+      "Source": "RFID WAIT"
+    },
+    {
+      "Key": "MainForm._feedback",
+      "TextKey": "MainForm._feedback",
+      "Source": "MANUAL MODE - Select product information in order."
+    },
+    {
+      "Key": "MainForm._feedback.State01",
+      "TextKey": "MainForm._feedback.State01",
+      "Source": "INSPECTION OPTIONS SAVED AND APPLIED"
+    },
+    {
+      "Key": "MainForm._feedback.State02",
+      "TextKey": "MainForm._feedback.State02",
+      "Source": "Complete the product information first."
+    },
+    {
+      "Key": "MainForm._feedback.State03",
+      "TextKey": "MainForm._feedback.State03",
+      "Source": "A maximum of three issue types can be selected."
+    },
+    {
+      "Key": "MainForm._feedback.State04",
+      "TextKey": "MainForm._feedback.State04",
+      "Source": "MODE CHANGE ERROR - {0}"
+    },
+    {
+      "Key": "MainForm._feedback.State05",
+      "TextKey": "MainForm._feedback.State05",
+      "Source": "AUTO MODE - Waiting for a DTI513 RFID tag."
+    },
+    {
+      "Key": "MainForm._feedback.State06",
+      "TextKey": "MainForm._feedback",
+      "Source": "MANUAL MODE - Select MODEL, ROBOT, SIZE, and SIDE in order."
+    },
+    {
+      "Key": "MainForm._feedback.MainModelRequired",
+      "TextKey": "MainForm._feedback.MainModelRequired",
+      "Source": "MANUAL MODEL REQUIRED - Select MODEL on the main screen."
+    },
+    {
+      "Key": "MainForm._feedback.ManualModelSaved",
+      "TextKey": "MainForm._feedback.ManualModelSaved",
+      "Source": "MANUAL PRODUCTION MODEL SAVED - {0}"
+    },
+    {
+      "Key": "MainForm._feedback.State07",
+      "TextKey": "MainForm._feedback.State07",
+      "Source": "{0} MODE SAVED - RFID start/stop failed. Check the reader."
+    },
+    {
+      "Key": "MainForm._feedback.State08",
+      "TextKey": "MainForm._feedback.State08",
+      "Source": "{0} SETTING FAILED - {1}"
+    },
+    {
+      "Key": "MainForm._feedback.State09",
+      "TextKey": "MainForm._feedback.State09",
+      "Source": "BASIC INFORMATION SETTING FAILED - {0}"
+    },
+    {
+      "Key": "MainForm._feedback.State10",
+      "TextKey": "MainForm._feedback.State10",
+      "Source": "BASIC INFORMATION SAVED - LINE {0} | MACHINE {1} | WORKSTATION ID {2}"
+    },
+    {
+      "Key": "MainForm._feedback.State11",
+      "TextKey": "MainForm._feedback.State11",
+      "Source": "RFID CONNECTING - {0} | P{1} | {2}"
+    },
+    {
+      "Key": "MainForm._feedback.State12",
+      "TextKey": "MainForm._feedback.State12",
+      "Source": "RFID SETTINGS SAVED - {0} | P{1} | {2}"
+    },
+    {
+      "Key": "MainForm._feedback.State13",
+      "TextKey": "MainForm._feedback.State13",
+      "Source": "RFID SETTINGS SAVED - Reconnection failed. Check the reader connection."
+    },
+    {
+      "Key": "MainForm._feedback.State14",
+      "TextKey": "MainForm._feedback.State14",
+      "Source": "RFID OK - Last ID {0}"
+    },
+    {
+      "Key": "MainForm._feedback.State15",
+      "TextKey": "MainForm._feedback.State15",
+      "Source": "Required information is missing."
+    },
+    {
+      "Key": "MainForm._feedback.State16",
+      "TextKey": "MainForm._feedback.State16",
+      "Source": "SAVE FAILED - {0}"
+    },
+    {
+      "Key": "MainForm._feedback.State17",
+      "TextKey": "MainForm._feedback.State17",
+      "Source": "SAVED - OPC UA SENT"
+    },
+    {
+      "Key": "MainForm._feedback.State18",
+      "TextKey": "MainForm._feedback.State18",
+      "Source": "SAVED LOCALLY - AUTOMATIC TRANSMISSION QUEUED"
+    },
+    {
+      "Key": "MainForm._feedback.LoadingStop.Sending",
+      "TextKey": "MainForm._feedback.LoadingStop.Sending",
+      "Source": "SENDING LOADING STOP REQUEST"
+    },
+    {
+      "Key": "MainForm._feedback.LoadingStop.Sent",
+      "TextKey": "MainForm._feedback.LoadingStop.Sent",
+      "Source": "LOADING STOP REQUEST SENT"
+    },
+    {
+      "Key": "MainForm._feedback.LoadingStop.Partial",
+      "TextKey": "MainForm._feedback.LoadingStop.Partial",
+      "Source": "LOADING STOP · ONE SERVER CONFIRMED"
+    },
+    {
+      "Key": "MainForm._feedback.LoadingStop.Unconfirmed",
+      "TextKey": "MainForm._feedback.LoadingStop.Unconfirmed",
+      "Source": "LOADING STOP REQUEST NOT CONFIRMED"
+    },
+    {
+      "Key": "MainForm._feedback.TeamCall.Partial",
+      "TextKey": "MainForm._feedback.TeamCall.Partial",
+      "Source": "{0} CALL · ONE SERVER CONFIRMED"
+    },
+    {
+      "Key": "MainForm._feedback.TeamCall.Unconfirmed",
+      "TextKey": "MainForm._feedback.TeamCall.Unconfirmed",
+      "Source": "{0} CALL NOT CONFIRMED"
+    },
+    {
+      "Key": "MainForm._feedback.TeamCall.OpcOff",
+      "TextKey": "MainForm._feedback.TeamCall.OpcOff",
+      "Source": "{0} CALL NOT SENT · OPC OFF"
+    },
+    {
+      "Key": "MainForm._feedback.TeamCall.NoMachine",
+      "TextKey": "MainForm._feedback.TeamCall.NoMachine",
+      "Source": "{0} CALL NOT SENT · CHECK LINE / MACHINE"
+    },
+    {
+      "Key": "MainForm._feedback.TeamCall.NoWorkstation",
+      "TextKey": "MainForm._feedback.TeamCall.NoWorkstation",
+      "Source": "{0} CALL NOT SENT · CHECK WORKSTATION ID"
+    },
+    {
+      "Key": "MainForm._feedback.DuplicateSave",
+      "TextKey": "MainForm._feedback.DuplicateSave",
+      "Source": "ALREADY SAVED - SAME LAST ID, SIZE AND L/R"
+    },
+    {
+      "Key": "MainForm._feedback.State19",
+      "TextKey": "MainForm._feedback.State05",
+      "Source": "AUTO MODE - Waiting for RFID tag."
+    },
+    {
+      "Key": "MainForm._feedback.Text021",
+      "TextKey": "MainForm._feedback.Text021",
+      "Source": "OPC UA SETTINGS SAVED - {0}"
+    },
+    {
+      "Key": "MainForm._feedback.Text022",
+      "TextKey": "MainForm._feedback.Text022",
+      "Source": "OPC UA DISABLED - {0}"
+    },
+    {
+      "Key": "MainForm._feedback.Text023",
+      "TextKey": "MainForm._feedback.Text023",
+      "Source": "RFID communication failed: {0}"
+    },
+    {
+      "Key": "MainForm._outboxStatus.Text024",
+      "TextKey": "MainForm._outboxStatus.Text024",
+      "Source": "OPC UA | PENDING {0} | {1}"
+    },
+    {
+      "Key": "Outbox.State.Text044",
+      "TextKey": "Outbox.State.Text044",
+      "Source": "STARTING"
+    },
+    {
+      "Key": "Outbox.State.Text045",
+      "TextKey": "Outbox.State.Text045",
+      "Source": "UP TO DATE"
+    },
+    {
+      "Key": "Outbox.State.Text046",
+      "TextKey": "Outbox.State.Text046",
+      "Source": "PAUSED - OPC OFF"
+    },
+    {
+      "Key": "Outbox.State.Text047",
+      "TextKey": "Outbox.State.Text047",
+      "Source": "WAITING"
+    },
+    {
+      "Key": "Outbox.State.Text048",
+      "TextKey": "Outbox.State.Text048",
+      "Source": "AUTO RETRY"
+    },
+    {
+      "Key": "Outbox.State.Text049",
+      "TextKey": "Outbox.State.Text049",
+      "Source": "SENDING"
+    },
+    {
+      "Key": "Outbox.State.Text050",
+      "TextKey": "Outbox.State.Text050",
+      "Source": "SENT"
+    },
+    {
+      "Key": "Outbox.State.Failed",
+      "TextKey": "Outbox.State.Failed",
+      "Source": "FAILED"
+    },
+    {
+      "Key": "Outbox.State.Text052",
+      "TextKey": "Outbox.State.Text052",
+      "Source": "CHECK CONNECTION SETTINGS"
+    },
+    {
+      "Key": "Outbox.State.Text053",
+      "TextKey": "Outbox.State.Text053",
+      "Source": "STORAGE ERROR"
+    },
+    {
+      "Key": "Outbox.State.Text054",
+      "TextKey": "Outbox.State.Text054",
+      "Source": "STOPPED"
+    },
+    {
+      "Key": "MainForm._emergencyStopButton.LoadingStop",
+      "TextKey": "MainForm._emergencyStopButton.LoadingStop",
+      "Source": "LOADING STOP"
+    },
+    {
+      "Key": "MainForm._teamCall1Button",
+      "TextKey": "MainForm._teamCall1Button",
+      "Source": "CALL"
+    },
+    {
+      "Key": "MainForm._teamCall2Button",
+      "TextKey": "MainForm._teamCall1Button",
+      "Source": "CALL"
+    },
+    {
+      "Key": "MainForm._teamCall3Button",
+      "TextKey": "MainForm._teamCall1Button",
+      "Source": "CALL"
+    },
+    {
+      "Key": "MainForm.TeamCallName.Tpm",
+      "TextKey": "MainForm.TeamCallName.Tpm",
+      "Source": "TPM"
+    },
+    {
+      "Key": "MainForm.TeamCallName.Modern",
+      "TextKey": "MainForm.TeamCallName.Modern",
+      "Source": "MODERN"
+    },
+    {
+      "Key": "MainForm.TeamCallName.Production",
+      "TextKey": "MainForm.TeamCallName.Production",
+      "Source": "PROD"
+    },
+    {
+      "Key": "MainForm._cancelButton",
+      "TextKey": "MainForm._cancelButton",
+      "Source": "CANCEL"
+    },
+    {
+      "Key": "MainForm._saveButton",
+      "TextKey": "MainForm._saveButton",
+      "Source": "SAVE"
+    },
+    {
+      "Key": "MainForm._saveCompletionBanner",
+      "TextKey": "MainForm._saveCompletionBanner",
+      "Source": "SAVE COMPLETED"
+    },
+    {
+      "Key": "MainForm._saveCompletionBanner.Failed",
+      "TextKey": "MainForm._saveCompletionBanner.Failed",
+      "Source": "SAVE FAILED"
+    },
+    {
+      "Key": "MainForm._teamCallNotice",
+      "TextKey": "MainForm._teamCallNotice",
+      "Source": "{0} CALL REQUESTED"
+    },
+    {
+      "Key": "SettingsForm.$title",
+      "TextKey": "SettingsForm.$title",
+      "Source": "MDRS Settings"
+    },
+    {
+      "Key": "SettingsForm._titleLabel",
+      "TextKey": "SettingsForm._titleLabel",
+      "Source": "SYSTEM SETTINGS"
+    },
+    {
+      "Key": "SettingsForm._subtitleLabel",
+      "TextKey": "SettingsForm._subtitleLabel",
+      "Source": "Basic information and DB Server connection"
+    },
+    {
+      "Key": "SettingsForm._basicTitle",
+      "TextKey": "SettingsForm._basicTitle",
+      "Source": "BASIC INFORMATION"
+    },
+    {
+      "Key": "SettingsForm._processTitle",
+      "TextKey": "SettingsForm._processTitle",
+      "Source": "PROCESS NAME"
+    },
+    {
+      "Key": "SettingsForm._lineTitle",
+      "TextKey": "SettingsForm._lineTitle",
+      "Source": "LINE NUMBER"
+    },
+    {
+      "Key": "SettingsForm._machineTitle",
+      "TextKey": "SettingsForm._machineTitle",
+      "Source": "MACHINE NUMBER"
+    },
+    {
+      "Key": "SettingsForm._rootTitle",
+      "TextKey": "SettingsForm._rootTitle",
+      "Source": "DATA ROOT"
+    },
+    {
+      "Key": "SettingsForm._languageTitle",
+      "TextKey": "SettingsForm._languageTitle",
+      "Source": "LANGUAGE"
+    },
+    {
+      "Key": "SettingsForm._settingsTitle",
+      "TextKey": "SettingsForm._titleLabel",
+      "Source": "SYSTEM SETTINGS"
+    },
+    {
+      "Key": "SettingsForm._basicSettingsTitle",
+      "TextKey": "SettingsForm._basicTitle",
+      "Source": "BASIC INFORMATION"
+    },
+    {
+      "Key": "SettingsForm._editBasicButton",
+      "TextKey": "SettingsForm._editBasicButton",
+      "Source": "EDIT"
+    },
+    {
+      "Key": "SettingsForm._editRfidButton",
+      "TextKey": "SettingsForm._editBasicButton",
+      "Source": "EDIT"
+    },
+    {
+      "Key": "SettingsForm._editOpcButton",
+      "TextKey": "SettingsForm._editBasicButton",
+      "Source": "EDIT"
+    },
+    {
+      "Key": "SettingsForm._configFilesTitle",
+      "TextKey": "SettingsForm._configFilesTitle",
+      "Source": "SETTING FILES"
+    },
+    {
+      "Key": "SettingsForm._openInspectionOptionsButton",
+      "TextKey": "SettingsForm._openInspectionOptionsButton",
+      "Source": "INSPECTION OPTIONS"
+    },
+    {
+      "Key": "SettingsForm._openConfigFolderButton",
+      "TextKey": "SettingsForm._openConfigFolderButton",
+      "Source": "OPEN SETTING FOLDER"
+    },
+    {
+      "Key": "SettingsForm._startupTitle",
+      "TextKey": "SettingsForm._startupTitle",
+      "Source": "WINDOWS STARTUP"
+    },
+    {
+      "Key": "SettingsForm._startupSummary",
+      "TextKey": "SettingsForm._startupSummary",
+      "Source": "Start MDRS for all users at Windows sign-in."
+    },
+    {
+      "Key": "SettingsForm._startupSummary.State01",
+      "TextKey": "SettingsForm._startupSummary.State01",
+      "Source": "Administrator approval canceled. Windows startup was not changed."
+    },
+    {
+      "Key": "SettingsForm._startupSummary.State02",
+      "TextKey": "SettingsForm._startupSummary.State02",
+      "Source": "Startup update failed: {0}"
+    },
+    {
+      "Key": "SettingsForm._startupSummary.State03",
+      "TextKey": "SettingsForm._startupSummary.State03",
+      "Source": "Unable to read Windows startup registration: {0}"
+    },
+    {
+      "Key": "SettingsForm._startupSummary.State04",
+      "TextKey": "SettingsForm._startupSummary.State04",
+      "Source": "Install MDRS before changing Windows startup."
+    },
+    {
+      "Key": "SettingsForm._startupSummary.State05",
+      "TextKey": "SettingsForm._startupSummary.State05",
+      "Source": "Windows startup is enabled for all users."
+    },
+    {
+      "Key": "SettingsForm._startupSummary.State06",
+      "TextKey": "SettingsForm._startupSummary.State06",
+      "Source": "Windows startup is disabled."
+    },
+    {
+      "Key": "SettingsForm._startupSummary.Text025",
+      "TextKey": "SettingsForm._startupSummary.Text025",
+      "Source": "{0} - All users at Windows sign-in. Changes require administrator approval."
+    },
+    {
+      "Key": "SettingsForm._startupSummary.Text026",
+      "TextKey": "SettingsForm._startupSummary.Text026",
+      "Source": "Conflicting MDRS startup shortcut. Ask an administrator to check it."
+    },
+    {
+      "Key": "SettingsForm._startupButton",
+      "TextKey": "SettingsForm._startupButton",
+      "Source": "OFF"
+    },
+    {
+      "Key": "SettingsForm._startupButton.State01",
+      "TextKey": "SettingsForm._startupButton.State01",
+      "Source": "ON"
+    },
+    {
+      "Key": "SettingsForm._startupButton.State02",
+      "TextKey": "SettingsForm._startupButton.State02",
+      "Source": "UNAVAILABLE"
+    },
+    {
+      "Key": "SettingsForm._mainButtonsTitle",
+      "TextKey": "SettingsForm._mainButtonsTitle",
+      "Source": "MAIN SCREEN BUTTONS"
+    },
+    {
+      "Key": "SettingsForm._showEmergencyStopButton.LoadingStopVisible",
+      "TextKey": "SettingsForm._showEmergencyStopButton.LoadingStopVisible",
+      "Source": "LOADING STOP · VISIBLE"
+    },
+    {
+      "Key": "SettingsForm._showEmergencyStopButton.LoadingStopHidden",
+      "TextKey": "SettingsForm._showEmergencyStopButton.LoadingStopHidden",
+      "Source": "LOADING STOP · HIDDEN"
+    },
+    {
+      "Key": "SettingsForm._showMaintenanceCallButton",
+      "TextKey": "SettingsForm._showMaintenanceCallButton",
+      "Source": "MAINTENANCE · VISIBLE"
+    },
+    {
+      "Key": "SettingsForm._showMaintenanceCallButton.Hidden",
+      "TextKey": "SettingsForm._showMaintenanceCallButton.Hidden",
+      "Source": "MAINTENANCE · HIDDEN"
+    },
+    {
+      "Key": "SettingsForm._shiftTimesTitle",
+      "TextKey": "SettingsForm._shiftTimesTitle",
+      "Source": "SHIFT TIMES"
+    },
+    {
+      "Key": "SettingsForm._shiftTimesEnabledButton.TotalCountOn",
+      "TextKey": "SettingsForm._shiftTimesEnabledButton.TotalCountOn",
+      "Source": "TOTAL COUNT RESET · ON"
+    },
+    {
+      "Key": "SettingsForm._shiftTimesEnabledButton.TotalCountOff",
+      "TextKey": "SettingsForm._shiftTimesEnabledButton.TotalCountOff",
+      "Source": "TOTAL COUNT RESET · OFF"
+    },
+    {
+      "Key": "SettingsForm._shift1StartButton",
+      "TextKey": "SettingsForm._shift1StartButton",
+      "Source": "SHIFT 1 START · {0}"
+    },
+    {
+      "Key": "SettingsForm._shift2StartButton",
+      "TextKey": "SettingsForm._shift2StartButton",
+      "Source": "SHIFT 2 START · {0}"
+    },
+    {
+      "Key": "SettingsForm._currentModeTitle",
+      "TextKey": "SettingsForm._currentModeTitle",
+      "Source": "CURRENT MODE"
+    },
+    {
+      "Key": "SettingsForm._applyStatusLabel.ManualModelLocked",
+      "TextKey": "SettingsForm._applyStatusLabel.ManualModelLocked",
+      "Source": "Switch to MANUAL mode to change the production model."
+    },
+    {
+      "Key": "SettingsForm._applyStatusLabel",
+      "TextKey": "SettingsForm._applyStatusLabel",
+      "Source": "{0} could not be applied. {1}"
+    },
+    {
+      "Key": "SettingsForm._applyStatusLabel.State01",
+      "TextKey": "SettingsForm._applyStatusLabel.State01",
+      "Source": "Applying {0}..."
+    },
+    {
+      "Key": "SettingsForm._applyStatusLabel.Text027",
+      "TextKey": "SettingsForm._applyStatusLabel.Text027",
+      "Source": "No apply handler is configured. No changes were saved."
+    },
+    {
+      "Key": "SettingsForm._applyStatusLabel.Text028",
+      "TextKey": "SettingsForm._applyStatusLabel.Text028",
+      "Source": "{0} mode applied."
+    },
+    {
+      "Key": "SettingsForm._applyStatusLabel.Text029",
+      "TextKey": "SettingsForm._applyStatusLabel.Text029",
+      "Source": "Mode saved, but RFID start/stop failed. Check the reader."
+    },
+    {
+      "Key": "SettingsForm._applyStatusLabel.Text030",
+      "TextKey": "SettingsForm._applyStatusLabel.Text030",
+      "Source": "BASIC INFORMATION saved and applied."
+    },
+    {
+      "Key": "SettingsForm._applyStatusLabel.Text031",
+      "TextKey": "SettingsForm._applyStatusLabel.Text031",
+      "Source": "RFID settings saved. Reconnection requested; check the RFID status indicator."
+    },
+    {
+      "Key": "SettingsForm._applyStatusLabel.Text032",
+      "TextKey": "SettingsForm._applyStatusLabel.Text032",
+      "Source": "RFID settings saved. The reader remains off in MANUAL mode."
+    },
+    {
+      "Key": "SettingsForm._applyStatusLabel.Text033",
+      "TextKey": "SettingsForm._applyStatusLabel.Text033",
+      "Source": "RFID settings saved, but reconnection failed. Check the RFID status and connection."
+    },
+    {
+      "Key": "SettingsForm._applyStatusLabel.Text034",
+      "TextKey": "SettingsForm._applyStatusLabel.Text034",
+      "Source": "OPC UA settings saved and applied."
+    },
+    {
+      "Key": "SettingsForm._applyStatusLabel.Text035",
+      "TextKey": "SettingsForm._applyStatusLabel.Text035",
+      "Source": "{0} was not saved. {1}"
+    },
+    {
+      "Key": "SettingsForm._applyStatusLabel.MainScreenButtonsSaved",
+      "TextKey": "SettingsForm._applyStatusLabel.MainScreenButtonsSaved",
+      "Source": "MAIN SCREEN BUTTONS saved and applied."
+    },
+    {
+      "Key": "SettingsForm._applyStatusLabel.ShiftTimesSaved",
+      "TextKey": "SettingsForm._applyStatusLabel.ShiftTimesSaved",
+      "Source": "SHIFT TIMES saved and applied."
+    },
+    {
+      "Key": "SettingsForm._openLogsFolderButton",
+      "TextKey": "SettingsForm._openLogsFolderButton",
+      "Source": "OPEN LOG FOLDER"
+    },
+    {
+      "Key": "SettingsForm._closeButton",
+      "TextKey": "SettingsForm._closeButton",
+      "Source": "CLOSE"
+    },
+    {
+      "Key": "BasicInformationTouchSettingsForm.$title",
+      "TextKey": "BasicInformationTouchSettingsForm.$title",
+      "Source": "MDRS Basic Information Settings"
+    },
+    {
+      "Key": "BasicInformationTouchSettingsForm._titleLabel",
+      "TextKey": "SettingsForm._basicTitle",
+      "Source": "BASIC INFORMATION"
+    },
+    {
+      "Key": "BasicInformationTouchSettingsForm._subtitleLabel",
+      "TextKey": "BasicInformationTouchSettingsForm._subtitleLabel",
+      "Source": "Process, line number, and workstation identification"
+    },
+    {
+      "Key": "BasicInformationTouchSettingsForm._processNameLabel",
+      "TextKey": "SettingsForm._processTitle",
+      "Source": "PROCESS NAME"
+    },
+    {
+      "Key": "BasicInformationTouchSettingsForm._lineNumberLabel",
+      "TextKey": "BasicInformationTouchSettingsForm._lineNumberLabel",
+      "Source": "LINE NUMBER (1-99)"
+    },
+    {
+      "Key": "BasicInformationTouchSettingsForm._machineNumberLabel",
+      "TextKey": "BasicInformationTouchSettingsForm._machineNumberLabel",
+      "Source": "MACHINE NUMBER (1-99)"
+    },
+    {
+      "Key": "BasicInformationTouchSettingsForm._validationLabel",
+      "TextKey": "BasicInformationTouchSettingsForm._validationLabel",
+      "Source": "LINE: 1-99 | WORKSTATION ID: 01-99 | PROCESS NAME: max 64 characters."
+    },
+    {
+      "Key": "BasicInformationTouchSettingsForm._validationLabel.State01",
+      "TextKey": "BasicInformationTouchSettingsForm._validationLabel.State01",
+      "Source": "Defaults loaded. Press APPLY to save."
+    },
+    {
+      "Key": "BasicInformationTouchSettingsForm._validationLabel.Text013",
+      "TextKey": "BasicInformationTouchSettingsForm._validationLabel.Text013",
+      "Source": "PROCESS NAME is required."
+    },
+    {
+      "Key": "BasicInformationTouchSettingsForm._validationLabel.Text014",
+      "TextKey": "BasicInformationTouchSettingsForm._validationLabel.Text014",
+      "Source": "PROCESS NAME must be {0} characters or fewer."
+    },
+    {
+      "Key": "BasicInformationTouchSettingsForm._validationLabel.Text015",
+      "TextKey": "BasicInformationTouchSettingsForm._validationLabel.Text015",
+      "Source": "PROCESS NAME must be a single line without control characters."
+    },
+    {
+      "Key": "BasicInformationTouchSettingsForm._validationLabel.Text016",
+      "TextKey": "BasicInformationTouchSettingsForm._validationLabel.Text016",
+      "Source": "{0}: enter 1-99 using at most 2 digits (no letters, signs, or decimals)."
+    },
+    {
+      "Key": "BasicInformationTouchSettingsForm._resetDefaultsButton",
+      "TextKey": "BasicInformationTouchSettingsForm._resetDefaultsButton",
+      "Source": "RESET DEFAULTS"
+    },
+    {
+      "Key": "BasicInformationTouchSettingsForm._cancelButton",
+      "TextKey": "MainForm._cancelButton",
+      "Source": "CANCEL"
+    },
+    {
+      "Key": "BasicInformationTouchSettingsForm._applyButton",
+      "TextKey": "BasicInformationTouchSettingsForm._applyButton",
+      "Source": "APPLY"
+    },
+    {
+      "Key": "RfidTouchSettingsForm.$title",
+      "TextKey": "RfidTouchSettingsForm.$title",
+      "Source": "RFID Touch Settings"
+    },
+    {
+      "Key": "RfidTouchSettingsForm._titleLabel",
+      "TextKey": "RfidTouchSettingsForm._titleLabel",
+      "Source": "RFID SETTINGS"
+    },
+    {
+      "Key": "RfidTouchSettingsForm._subtitleLabel",
+      "TextKey": "RfidTouchSettingsForm._subtitleLabel",
+      "Source": "Touch-friendly address, I/O port, and read-mode setup"
+    },
+    {
+      "Key": "RfidTouchSettingsForm._ipTitle",
+      "TextKey": "RfidTouchSettingsForm._ipTitle",
+      "Source": "MASTER IP ADDRESS"
+    },
+    {
+      "Key": "RfidTouchSettingsForm._portTitle",
+      "TextKey": "RfidTouchSettingsForm._portTitle",
+      "Source": "I/O PORT  ·  SELECT 1-4"
+    },
+    {
+      "Key": "RfidTouchSettingsForm._validationLabel",
+      "TextKey": "RfidTouchSettingsForm._validationLabel",
+      "Source": "Touch an IP box, then use the keypad. Values are limited to 0-255."
+    },
+    {
+      "Key": "RfidTouchSettingsForm._validationLabel.State01",
+      "TextKey": "BasicInformationTouchSettingsForm._validationLabel.State01",
+      "Source": "Defaults loaded. Press APPLY to save."
+    },
+    {
+      "Key": "RfidTouchSettingsForm._validationLabel.State02",
+      "TextKey": "RfidTouchSettingsForm._validationLabel.State02",
+      "Source": "The saved RFID address is not IPv4. Enter four IPv4 numbers."
+    },
+    {
+      "Key": "RfidTouchSettingsForm._validationLabel.State03",
+      "TextKey": "RfidTouchSettingsForm._validationLabel.State03",
+      "Source": "Each IP number must be between 0 and 255."
+    },
+    {
+      "Key": "RfidTouchSettingsForm._validationLabel.State04",
+      "TextKey": "RfidTouchSettingsForm._validationLabel.State04",
+      "Source": "Complete all four IP boxes with values from 0 to 255."
+    },
+    {
+      "Key": "RfidTouchSettingsForm._validationLabel.Text036",
+      "TextKey": "RfidTouchSettingsForm._validationLabel.Text036",
+      "Source": "Select an I/O port from 1 to 4."
+    },
+    {
+      "Key": "RfidTouchSettingsForm._validationLabel.Text037",
+      "TextKey": "RfidTouchSettingsForm._validationLabel.Text037",
+      "Source": "Select AUTO or COMMAND read mode."
+    },
+    {
+      "Key": "RfidTouchSettingsForm._validationLabel.Text038",
+      "TextKey": "RfidTouchSettingsForm._validationLabel.Text038",
+      "Source": "Active and Standby OPC UA endpoints must be different."
+    },
+    {
+      "Key": "RfidTouchSettingsForm._validationLabel.Text039",
+      "TextKey": "RfidTouchSettingsForm._validationLabel.Text039",
+      "Source": "Standby endpoint must be a valid opc.tcp:// URL with a TCP port."
+    },
+    {
+      "Key": "RfidTouchSettingsForm._readModeTitle",
+      "TextKey": "RfidTouchSettingsForm._readModeTitle",
+      "Source": "RFID READ MODE"
+    },
+    {
+      "Key": "RfidTouchSettingsForm._applyHelp",
+      "TextKey": "RfidTouchSettingsForm._applyHelp",
+      "Source": "APPLY saves all three RFID settings to settings.json.\r\n\r\nAUTO operation reconnects immediately with the new settings."
+    },
+    {
+      "Key": "RfidTouchSettingsForm._clearButton",
+      "TextKey": "RfidTouchSettingsForm._clearButton",
+      "Source": "CLEAR"
+    },
+    {
+      "Key": "RfidTouchSettingsForm._backspaceButton",
+      "TextKey": "RfidTouchSettingsForm._backspaceButton",
+      "Source": "BACK"
+    },
+    {
+      "Key": "RfidTouchSettingsForm._resetDefaultsButton",
+      "TextKey": "BasicInformationTouchSettingsForm._resetDefaultsButton",
+      "Source": "RESET DEFAULTS"
+    },
+    {
+      "Key": "RfidTouchSettingsForm._cancelButton",
+      "TextKey": "MainForm._cancelButton",
+      "Source": "CANCEL"
+    },
+    {
+      "Key": "RfidTouchSettingsForm._applyButton",
+      "TextKey": "BasicInformationTouchSettingsForm._applyButton",
+      "Source": "APPLY"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm.$title",
+      "TextKey": "OpcUaTouchSettingsForm.$title",
+      "Source": "OPC UA Touch Settings"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._titleLabel",
+      "TextKey": "OpcUaTouchSettingsForm._titleLabel",
+      "Source": "OPC UA SETTINGS"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._subtitleLabel",
+      "TextKey": "OpcUaTouchSettingsForm._subtitleLabel",
+      "Source": "Touch-friendly endpoint and connection setup"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._ipTitle",
+      "TextKey": "OpcUaTouchSettingsForm._ipTitle",
+      "Source": "ACTIVE SERVER IP"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._serverPortTitle",
+      "TextKey": "OpcUaTouchSettingsForm._serverPortTitle",
+      "Source": "ACTIVE TCP PORT  ·  1-65535"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._standbyIpTitle",
+      "TextKey": "OpcUaTouchSettingsForm._standbyIpTitle",
+      "Source": "STANDBY SERVER IP  ·  OPTIONAL"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._standbyPortTitle",
+      "TextKey": "OpcUaTouchSettingsForm._standbyPortTitle",
+      "Source": "STANDBY TCP PORT  ·  1-65535"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._validationLabel",
+      "TextKey": "BasicInformationTouchSettingsForm._validationLabel.State01",
+      "Source": "Defaults loaded. Press APPLY to save."
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._validationLabel.State01",
+      "TextKey": "OpcUaTouchSettingsForm._validationLabel.State01",
+      "Source": "The saved OPC UA address is not IPv4. Enter four IPv4 numbers."
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._validationLabel.State02",
+      "TextKey": "OpcUaTouchSettingsForm._validationLabel.State02",
+      "Source": "Touch an IP box or TCP PORT, then use the numeric keypad."
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._validationLabel.State03",
+      "TextKey": "OpcUaTouchSettingsForm._validationLabel.State03",
+      "Source": "Tap LOGIN ID or PASSWORD to open the touch keyboard."
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._validationLabel.State04",
+      "TextKey": "OpcUaTouchSettingsForm._validationLabel.State04",
+      "Source": "Enter the OPC UA login ID."
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._validationLabel.State05",
+      "TextKey": "OpcUaTouchSettingsForm._validationLabel.State05",
+      "Source": "Enter the OPC UA password."
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._validationLabel.Text001",
+      "TextKey": "OpcUaTouchSettingsForm._validationLabel.Text001",
+      "Source": "Complete all four {0} IP boxes (0-255)."
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._validationLabel.Text002",
+      "TextKey": "OpcUaTouchSettingsForm._validationLabel.Text002",
+      "Source": "Enter a {0} TCP port from 1 to 65535."
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._validationLabel.Text003",
+      "TextKey": "OpcUaTouchSettingsForm._validationLabel.Text003",
+      "Source": "Each IP number must be 0-255; TCP port must be 1-65535."
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._validationLabel.Text004",
+      "TextKey": "OpcUaTouchSettingsForm._validationLabel.Text004",
+      "Source": "Anonymous login selected. Login ID and password are not required."
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._validationLabel.Text040",
+      "TextKey": "RfidTouchSettingsForm._validationLabel.Text036",
+      "Source": "Select an I/O port from 1 to 4."
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._validationLabel.Text041",
+      "TextKey": "RfidTouchSettingsForm._validationLabel.Text037",
+      "Source": "Select AUTO or COMMAND read mode."
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._validationLabel.Text042",
+      "TextKey": "RfidTouchSettingsForm._validationLabel.Text038",
+      "Source": "Active and Standby OPC UA endpoints must be different."
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._validationLabel.Text043",
+      "TextKey": "RfidTouchSettingsForm._validationLabel.Text039",
+      "Source": "Standby endpoint must be a valid opc.tcp:// URL with a TCP port."
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._credentialsTitle",
+      "TextKey": "OpcUaTouchSettingsForm._credentialsTitle",
+      "Source": "AUTHENTICATION"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._anonymousButton",
+      "TextKey": "OpcUaTouchSettingsForm._anonymousButton",
+      "Source": "ANONYMOUS"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._userNamePasswordButton",
+      "TextKey": "OpcUaTouchSettingsForm._userNamePasswordButton",
+      "Source": "ID / PASSWORD"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._credentialsStateLabel",
+      "TextKey": "OpcUaTouchSettingsForm._credentialsStateLabel",
+      "Source": "LOCKED  ·  ANONYMOUS / NO LOGIN REQUIRED"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._credentialsStateLabel.State01",
+      "TextKey": "OpcUaTouchSettingsForm._credentialsStateLabel.State01",
+      "Source": "EDITABLE  ·  ID / PASSWORD LOGIN"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._credentialsStateLabel.Text005",
+      "TextKey": "OpcUaTouchSettingsForm._credentialsStateLabel.State01",
+      "Source": "EDITABLE  ·  TAP LOGIN ID / PASSWORD"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._userIdLabel",
+      "TextKey": "OpcUaTouchSettingsForm._userIdLabel",
+      "Source": "LOGIN ID"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._passwordLabel",
+      "TextKey": "OpcUaTouchSettingsForm._passwordLabel",
+      "Source": "PASSWORD"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._showPasswordButton",
+      "TextKey": "MainForm._robotStatus",
+      "Source": "LOCKED"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._showPasswordButton.State01",
+      "TextKey": "OpcUaTouchSettingsForm._showPasswordButton.State01",
+      "Source": "SHOW"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._showPasswordButton.State02",
+      "TextKey": "OpcUaTouchSettingsForm._showPasswordButton.State02",
+      "Source": "HIDE"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._enabledTitle",
+      "TextKey": "OpcUaTouchSettingsForm._enabledTitle",
+      "Source": "OPC UA CONNECTION"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._enabledButton",
+      "TextKey": "OpcUaTouchSettingsForm._enabledButton",
+      "Source": "ENABLED"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._disabledButton",
+      "TextKey": "OpcUaTouchSettingsForm._disabledButton",
+      "Source": "DISABLED"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._derivedNodeIdHelp",
+      "TextKey": "OpcUaTouchSettingsForm._derivedNodeIdHelp",
+      "Source": "Node ID is generated from LINE + MACHINE + ROBOT.\r\nExample: ns=2;s=RS01.MC01.A"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._clearButton",
+      "TextKey": "RfidTouchSettingsForm._clearButton",
+      "Source": "CLEAR"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._backspaceButton",
+      "TextKey": "RfidTouchSettingsForm._backspaceButton",
+      "Source": "BACK"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._resetDefaultsButton",
+      "TextKey": "BasicInformationTouchSettingsForm._resetDefaultsButton",
+      "Source": "RESET DEFAULTS"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._cancelButton",
+      "TextKey": "MainForm._cancelButton",
+      "Source": "CANCEL"
+    },
+    {
+      "Key": "OpcUaTouchSettingsForm._applyButton",
+      "TextKey": "BasicInformationTouchSettingsForm._applyButton",
+      "Source": "APPLY"
+    },
+    {
+      "Key": "InspectionOptionsFileEditorForm.$title",
+      "TextKey": "InspectionOptionsFileEditorForm.$title",
+      "Source": "MDRS Inspection Options"
+    },
+    {
+      "Key": "InspectionOptionsFileEditorForm._titleLabel",
+      "TextKey": "SettingsForm._openInspectionOptionsButton",
+      "Source": "INSPECTION OPTIONS"
+    },
+    {
+      "Key": "InspectionOptionsFileEditorForm._subtitleLabel",
+      "TextKey": "InspectionOptionsFileEditorForm._subtitleLabel",
+      "Source": "Robot, model, size, side and issue type configuration"
+    },
+    {
+      "Key": "InspectionOptionsFileEditorForm._statusLabel",
+      "TextKey": "InspectionOptionsFileEditorForm._statusLabel",
+      "Source": "SAVE FILE / Ctrl+S validates and applies changes immediately. Existing valid selections are kept; removed choices must be selected again. CANCEL leaves the file unchanged."
+    },
+    {
+      "Key": "InspectionOptionsFileEditorForm._statusLabel.State01",
+      "TextKey": "InspectionOptionsFileEditorForm._statusLabel.State01",
+      "Source": "Unable to read the file. {0}"
+    },
+    {
+      "Key": "InspectionOptionsFileEditorForm._statusLabel.State02",
+      "TextKey": "InspectionOptionsFileEditorForm._statusLabel.State02",
+      "Source": "Default configuration is read-only. Edit Config/inspection-options.json instead."
+    },
+    {
+      "Key": "InspectionOptionsFileEditorForm._statusLabel.State03",
+      "TextKey": "InspectionOptionsFileEditorForm._statusLabel.State03",
+      "Source": "Unable to save the file. {0}"
+    },
+    {
+      "Key": "InspectionOptionsFileEditorForm._statusLabel.State04",
+      "TextKey": "InspectionOptionsFileEditorForm._statusLabel.State04",
+      "Source": "Defaults loaded. Press SAVE FILE to apply."
+    },
+    {
+      "Key": "InspectionOptionsFileEditorForm._resetDefaultsButton",
+      "TextKey": "BasicInformationTouchSettingsForm._resetDefaultsButton",
+      "Source": "RESET DEFAULTS"
+    },
+    {
+      "Key": "InspectionOptionsFileEditorForm._cancelButton",
+      "TextKey": "MainForm._cancelButton",
+      "Source": "CANCEL"
+    },
+    {
+      "Key": "InspectionOptionsFileEditorForm._saveButton",
+      "TextKey": "InspectionOptionsFileEditorForm._saveButton",
+      "Source": "SAVE FILE"
+    },
+    {
+      "Key": "TouchKeyboardForm.$title",
+      "TextKey": "TouchKeyboardForm.$title",
+      "Source": "MDRS Touch Keyboard"
+    },
+    {
+      "Key": "TouchKeyboardForm._titleLabel",
+      "TextKey": "TouchKeyboardForm._titleLabel",
+      "Source": "ENTER TEXT"
+    },
+    {
+      "Key": "TouchKeyboardForm._titleLabel.State01",
+      "TextKey": "TouchKeyboardForm._titleLabel.State01",
+      "Source": "SETTINGS PASSWORD"
+    },
+    {
+      "Key": "TouchKeyboardForm._titleLabel.State02",
+      "TextKey": "SettingsForm._processTitle",
+      "Source": "PROCESS NAME"
+    },
+    {
+      "Key": "TouchKeyboardForm._titleLabel.State03",
+      "TextKey": "BasicInformationTouchSettingsForm._lineNumberLabel",
+      "Source": "LINE NUMBER (1-99)"
+    },
+    {
+      "Key": "TouchKeyboardForm._titleLabel.State04",
+      "TextKey": "BasicInformationTouchSettingsForm._machineNumberLabel",
+      "Source": "MACHINE NUMBER (1-99)"
+    },
+    {
+      "Key": "TouchKeyboardForm._titleLabel.State06",
+      "TextKey": "OpcUaTouchSettingsForm._userIdLabel",
+      "Source": "LOGIN ID"
+    },
+    {
+      "Key": "TouchKeyboardForm._titleLabel.State07",
+      "TextKey": "OpcUaTouchSettingsForm._passwordLabel",
+      "Source": "PASSWORD"
+    },
+    {
+      "Key": "TouchKeyboardForm._titleLabel.Shift1Start",
+      "TextKey": "TouchKeyboardForm._titleLabel.Shift1Start",
+      "Source": "SHIFT 1 START"
+    },
+    {
+      "Key": "TouchKeyboardForm._titleLabel.Shift2Start",
+      "TextKey": "TouchKeyboardForm._titleLabel.Shift2Start",
+      "Source": "SHIFT 2 START"
+    },
+    {
+      "Key": "TouchKeyboardForm._validationLabel.ShiftTimeHint",
+      "TextKey": "TouchKeyboardForm._validationLabel.ShiftTimeHint",
+      "Source": "Enter four digits in 24-hour time (HHMM)."
+    },
+    {
+      "Key": "TouchKeyboardForm._validationLabel.InvalidShiftTime",
+      "TextKey": "TouchKeyboardForm._validationLabel.InvalidShiftTime",
+      "Source": "Enter a valid time in HHMM format."
+    },
+    {
+      "Key": "TouchKeyboardForm._validationLabel.ShiftOrder",
+      "TextKey": "TouchKeyboardForm._validationLabel.ShiftOrder",
+      "Source": "SHIFT 1 must start before SHIFT 2."
+    },
+    {
+      "Key": "TouchKeyboardForm._validationLabel.State01",
+      "TextKey": "TouchKeyboardForm._validationLabel.State01",
+      "Source": "Enter password to access system settings."
+    },
+    {
+      "Key": "TouchKeyboardForm._validationLabel.State02",
+      "TextKey": "TouchKeyboardForm._validationLabel.State02",
+      "Source": "Incorrect password. Please try again."
+    },
+    {
+      "Key": "TouchKeyboardForm._validationLabel.Text006",
+      "TextKey": "TouchKeyboardForm._validationLabel.Text006",
+      "Source": "Maximum {0} {1}."
+    },
+    {
+      "Key": "TouchKeyboardForm._validationLabel.Text007",
+      "TextKey": "TouchKeyboardForm._validationLabel.Text007",
+      "Source": "Enter exactly {0} digits."
+    },
+    {
+      "Key": "TouchKeyboardForm._validationLabel.Text008",
+      "TextKey": "TouchKeyboardForm._validationLabel.Text008",
+      "Source": "Enter at most {0} digits."
+    },
+    {
+      "Key": "TouchKeyboardForm._validationLabel.Text009",
+      "TextKey": "TouchKeyboardForm._validationLabel.Text009",
+      "Source": "Required: 1-99. Saved as two digits (1 -> 01)."
+    },
+    {
+      "Key": "TouchKeyboardForm._validationLabel.Text010",
+      "TextKey": "TouchKeyboardForm._validationLabel.Text010",
+      "Source": "Required: 1-99. Maximum 2 digits."
+    },
+    {
+      "Key": "TouchKeyboardForm._validationLabel.Text011",
+      "TextKey": "TouchKeyboardForm._validationLabel.Text011",
+      "Source": "Required: 1-64 characters."
+    },
+    {
+      "Key": "TouchKeyboardForm._validationLabel.Text017",
+      "TextKey": "BasicInformationTouchSettingsForm._validationLabel.Text013",
+      "Source": "PROCESS NAME is required."
+    },
+    {
+      "Key": "TouchKeyboardForm._validationLabel.Text018",
+      "TextKey": "BasicInformationTouchSettingsForm._validationLabel.Text014",
+      "Source": "PROCESS NAME must be {0} characters or fewer."
+    },
+    {
+      "Key": "TouchKeyboardForm._validationLabel.Text019",
+      "TextKey": "BasicInformationTouchSettingsForm._validationLabel.Text015",
+      "Source": "PROCESS NAME must be a single line without control characters."
+    },
+    {
+      "Key": "TouchKeyboardForm._validationLabel.Text020",
+      "TextKey": "BasicInformationTouchSettingsForm._validationLabel.Text016",
+      "Source": "{0}: enter 1-99 using at most 2 digits (no letters, signs, or decimals)."
+    },
+    {
+      "Key": "TouchKeyboardForm._spaceButton",
+      "TextKey": "TouchKeyboardForm._spaceButton",
+      "Source": "SPACE"
+    },
+    {
+      "Key": "TouchKeyboardForm._backspaceButton",
+      "TextKey": "RfidTouchSettingsForm._backspaceButton",
+      "Source": "BACK"
+    },
+    {
+      "Key": "TouchKeyboardForm._clearButton",
+      "TextKey": "RfidTouchSettingsForm._clearButton",
+      "Source": "CLEAR"
+    },
+    {
+      "Key": "TouchKeyboardForm._cancelButton",
+      "TextKey": "MainForm._cancelButton",
+      "Source": "CANCEL"
+    },
+    {
+      "Key": "EmergencyStopConfirmationForm.$title.LoadingStop",
+      "TextKey": "MainForm._emergencyStopButton.LoadingStop",
+      "Source": "LOADING STOP"
+    },
+    {
+      "Key": "EmergencyStopConfirmationForm._warningTitle.LoadingStop",
+      "TextKey": "MainForm._emergencyStopButton.LoadingStop",
+      "Source": "LOADING STOP"
+    },
+    {
+      "Key": "EmergencyStopConfirmationForm._questionLabel.LoadingStop",
+      "TextKey": "EmergencyStopConfirmationForm._questionLabel.LoadingStop",
+      "Source": "Stop loading products on\r\nLine {0}, Machine {1}?"
+    },
+    {
+      "Key": "EmergencyStopConfirmationForm._requestLabel.LoadingStop",
+      "TextKey": "EmergencyStopConfirmationForm._requestLabel.LoadingStop",
+      "Source": "The current job will continue. No new products will be loaded."
+    },
+    {
+      "Key": "EmergencyStopConfirmationForm._cancelButton",
+      "TextKey": "MainForm._cancelButton",
+      "Source": "CANCEL"
+    },
+    {
+      "Key": "EmergencyStopConfirmationForm._confirmButton",
+      "TextKey": "EmergencyStopConfirmationForm._confirmButton",
+      "Source": "CONFIRM"
+    },
+    {
+      "Key": "ClickOnceUpdateForm.$title",
+      "TextKey": "ClickOnceUpdateForm._titleLabel",
+      "Source": "UPDATE AVAILABLE"
+    },
+    {
+      "Key": "ClickOnceUpdateForm._titleLabel",
+      "TextKey": "ClickOnceUpdateForm._titleLabel",
+      "Source": "UPDATE AVAILABLE"
+    },
+    {
+      "Key": "ClickOnceUpdateForm._messageLabel",
+      "TextKey": "ClickOnceUpdateForm._messageLabel",
+      "Source": "MDRS v{0} is ready to install.\r\nMDRS will close and reopen to update."
+    },
+    {
+      "Key": "ClickOnceUpdateForm._laterButton",
+      "TextKey": "ClickOnceUpdateForm._laterButton",
+      "Source": "LATER"
+    },
+    {
+      "Key": "ClickOnceUpdateForm._updateButton",
+      "TextKey": "ClickOnceUpdateForm._updateButton",
+      "Source": "UPDATE"
+    },
+    {
+      "Key": "Messages.Caption",
+      "TextKey": "SettingsForm.$title",
+      "Source": "MDRS Settings"
+    },
+    {
+      "Key": "Messages.Caption.State01",
+      "TextKey": "Messages.Caption.State01",
+      "Source": "MDRS - Reset Defaults"
+    },
+    {
+      "Key": "Messages.Body",
+      "TextKey": "Messages.Body",
+      "Source": "Reset {0} to defaults?"
+    },
+    {
+      "Key": "Messages.Body.State01",
+      "TextKey": "Messages.Body.State01",
+      "Source": "Reset {0} to defaults?\r\n{1}"
+    },
+    {
+      "Key": "Messages.Body.State02",
+      "TextKey": "Messages.Body.State02",
+      "Source": "Invalid SettingsPassword. Set four digits in Config/settings.json and restart MDRS."
+    },
+    {
+      "Key": "Messages.Body.State03",
+      "TextKey": "Messages.Body.State03",
+      "Source": "The file was saved, but the screen could not be updated. Restart MDRS to load it.\r\n{0}"
+    },
+    {
+      "Key": "Messages.Body.State04",
+      "TextKey": "Messages.Body.State04",
+      "Source": "Unable to open the {0} folder.\r\n{1}\r\n\r\n{2}"
+    },
+    {
+      "Key": "Messages.Body.ClickOnceUpdateLaunchFailed",
+      "TextKey": "Messages.Body.ClickOnceUpdateLaunchFailed",
+      "Source": "Could not start the update. Open MDRS again and retry."
+    },
+    {
+      "Key": "ProductionDashboardForm.$title",
+      "TextKey": "ProductionDashboardForm._heading",
+      "Source": "MDRS | TODAY’S PRODUCTION STATUS"
+    },
+    {
+      "Key": "ProductionDashboardForm._heading",
+      "TextKey": "ProductionDashboardForm._heading",
+      "Source": "MDRS | TODAY’S PRODUCTION STATUS"
+    },
+    {
+      "Key": "ProductionDashboardForm._close",
+      "TextKey": "SettingsForm._closeButton",
+      "Source": "CLOSE"
+    },
+    {
+      "Key": "ProductionDashboardForm._totalTab",
+      "TextKey": "ProductionDashboardForm._totalTab",
+      "Source": "TOTAL"
+    },
+    {
+      "Key": "ProductionDashboardForm._status.Loading",
+      "TextKey": "ProductionDashboardForm._status.Loading",
+      "Source": "LOADING PRODUCTION DATA…"
+    },
+    {
+      "Key": "ProductionDashboardForm._status.Empty",
+      "TextKey": "ProductionDashboardForm._status.Empty",
+      "Source": "NO SAVES IN THESE SHIFTS"
+    },
+    {
+      "Key": "ProductionDashboardForm._status.Unavailable",
+      "TextKey": "ProductionDashboardForm._status.Unavailable",
+      "Source": "PRODUCTION DATA UNAVAILABLE"
+    },
+    {
+      "Key": "ProductionDashboardForm._shift1Heading",
+      "TextKey": "ProductionDashboardForm._shift1Heading",
+      "Source": "SHIFT 1    06:00 – 14:00"
+    },
+    {
+      "Key": "ProductionDashboardForm._shift2Heading",
+      "TextKey": "ProductionDashboardForm._shift2Heading",
+      "Source": "SHIFT 2    14:00 – 22:00"
+    },
+    {
+      "Key": "ProductionDashboardForm.Grid.Result",
+      "TextKey": "ProductionDashboardForm.Grid.Result",
+      "Source": "RESULT"
+    },
+    {
+      "Key": "ProductionDashboardForm.Grid.Total",
+      "TextKey": "ProductionDashboardForm._totalTab",
+      "Source": "TOTAL"
+    },
+    {
+      "Key": "ProductionDashboardForm.Grid.TotalCount",
+      "TextKey": "MainForm._totalCountTitle",
+      "Source": "TOTAL COUNT"
+    },
+    {
+      "Key": "ProductionDashboardForm.Grid.LeftShoe",
+      "TextKey": "ProductionDashboardForm.Grid.LeftShoe",
+      "Source": "LEFT SHOE"
+    },
+    {
+      "Key": "ProductionDashboardForm.Grid.RightShoe",
+      "TextKey": "ProductionDashboardForm.Grid.RightShoe",
+      "Source": "RIGHT SHOE"
+    },
+    {
+      "Key": "ProductionDashboardForm.Grid.Pass",
+      "TextKey": "ProductionDashboardForm.Grid.Pass",
+      "Source": "PASS"
+    },
+    {
+      "Key": "ProductionDashboardForm.Grid.Defective",
+      "TextKey": "ProductionDashboardForm.Grid.Defective",
+      "Source": "DEFECTIVE"
+    },
+    {
+      "Key": "ProductionDashboardForm.Grid.DefectRate",
+      "TextKey": "ProductionDashboardForm.Grid.DefectRate",
+      "Source": "DEFECT RATE"
+    },
+    {
+      "Key": "ProductionDashboardForm.Grid.Unknown",
+      "TextKey": "ProductionDashboardForm.Grid.Unknown",
+      "Source": "ISSUE {0} ({1})"
+    },
+    {
+      "Key": "SettingsForm._mesTitle",
+      "TextKey": "SettingsForm._mesTitle",
+      "Source": "DB Server"
+    },
+    {
+      "Key": "SettingsForm._mesConnectionTitle",
+      "TextKey": "SettingsForm._mesConnectionTitle",
+      "Source": "DB Server"
+    },
+    {
+      "Key": "SettingsForm._editMesButton",
+      "TextKey": "SettingsForm._editMesButton",
+      "Source": "EDIT"
+    },
+    {
+      "Key": "MesSettingsForm.$title",
+      "TextKey": "MesSettingsForm.$title",
+      "Source": "MDRS DB Server Connection"
+    },
+    {
+      "Key": "MesSettingsForm._serverLabel",
+      "TextKey": "MesSettingsForm._serverLabel",
+      "Source": "SQL server"
+    },
+    {
+      "Key": "MesSettingsForm._portLabel",
+      "TextKey": "MesSettingsForm._portLabel",
+      "Source": "Port"
+    },
+    {
+      "Key": "MesSettingsForm._databaseLabel",
+      "TextKey": "MesSettingsForm._databaseLabel",
+      "Source": "Database"
+    },
+    {
+      "Key": "MesSettingsForm._userIdLabel",
+      "TextKey": "MesSettingsForm._userIdLabel",
+      "Source": "User ID"
+    },
+    {
+      "Key": "MesSettingsForm._passwordLabel",
+      "TextKey": "MesSettingsForm._passwordLabel",
+      "Source": "Password"
+    },
+    {
+      "Key": "MesSettingsForm._trustCertificate",
+      "TextKey": "MesSettingsForm._trustCertificate",
+      "Source": "Trust server certificate"
+    },
+    {
+      "Key": "MesSettingsForm._test",
+      "TextKey": "MesSettingsForm._test",
+      "Source": "TEST CONNECTION"
+    },
+    {
+      "Key": "MesSettingsForm._apply",
+      "TextKey": "MesSettingsForm._apply",
+      "Source": "APPLY"
+    },
+    {
+      "Key": "MesSettingsForm._cancel",
+      "TextKey": "MesSettingsForm._cancel",
+      "Source": "CANCEL"
+    },
+    {
+      "Key": "MesSettingsForm._status.Missing",
+      "TextKey": "MesSettingsForm._status.Missing",
+      "Source": "Enter a server, database, user ID, and password."
+    },
+    {
+      "Key": "MesSettingsForm._status.Checking",
+      "TextKey": "MesSettingsForm._status.Checking",
+      "Source": "Checking connection…"
+    },
+    {
+      "Key": "MesSettingsForm._status.Success",
+      "TextKey": "MesSettingsForm._status.Success",
+      "Source": "DB Server connection succeeded."
+    },
+    {
+      "Key": "MesSettingsForm._status.Failed",
+      "TextKey": "MesSettingsForm._status.Failed",
+      "Source": "DB Server connection failed. Check the connection settings."
+    },
+    {
+      "Key": "MainForm._titleLabel",
+      "TextKey": "MainForm._titleLabel",
+      "Source": "MDRS  |  MACHINE DEFECT REPORTING SYSTEM"
+    },
+    {
+      "Key": "MainForm._feedback.MdrsModelSaved",
+      "TextKey": "MainForm._feedback.MdrsModelSaved",
+      "Source": "PRODUCTION MODEL SAVED - {0}"
+    },
+    {
+      "Key": "MainForm._feedback.MdrsSelect",
+      "TextKey": "MainForm._feedback.MdrsSelect",
+      "Source": "Select MODEL, SIZE, SIDE, and ISSUE TYPE."
+    },
+    {
+      "Key": "MainForm._feedback.MdrsSaved",
+      "TextKey": "MainForm._feedback.MdrsSaved",
+      "Source": "SAVED - DB Server"
+    },
+    {
+      "Key": "MainForm._feedback.MdrsFailure",
+      "TextKey": "MainForm._feedback.MdrsFailure",
+      "Source": "SAVE FAILED - {0}"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <AssemblyName>MDRS</AssemblyName>
+    <Product>MDRS</Product>
+    <Title>MDRS - Machine Defect Reporting System</Title>
+    <Description>Machine Defect Reporting System</Description>
+    <Version>1.0.0</Version>
+    <InformationalVersion>1.0.0</InformationalVersion>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ForceDesignerDpiUnaware>true</ForceDesignerDpiUnaware>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ApplicationIcon>Assets\vsis-icon.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="6.1.8" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Defaults\*.json" LogicalName="MIRS.Defaults.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="img\*.png" LogicalName="MIRS.DefectImages.%(Filename)%(Extension)" WithCulture="false" />
+    <EmbeddedResource Include="..\docs\MDRS_OPERATING_GUIDE.md;..\docs\MDRS_OPERATING_GUIDE.ko.md"
+                      LogicalName="MIRS.Manuals.%(Filename)%(Extension)" WithCulture="false" />
+    <!-- Read-only UI target aliases keep editable translations unique across forms. -->
+    <EmbeddedResource Include="Localization\ui-text-bindings.json" LogicalName="MIRS.Localization.UiTextBindings.json" />
+    <!-- Publish the same originals embedded above so Config/Defaults matches this executable. -->
+    <None Update="Defaults\*.json" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Presentation\MainForm.ClickOnceUpdate.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Presentation\ClickOnceUpdateForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Presentation\ClickOnceUpdateForm.Designer.cs">
+      <DependentUpon>ClickOnceUpdateForm.cs</DependentUpon>
+    </Compile>
+    <Compile Update="Presentation\InspectionOptionsFileEditorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Presentation\InspectionOptionsFileEditorForm.Designer.cs">
+      <DependentUpon>InspectionOptionsFileEditorForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Update="Presentation\InspectionOptionsFileEditorForm.resx">
+      <DependentUpon>InspectionOptionsFileEditorForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Update="Presentation\MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Presentation\MainForm.Layout.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Presentation\MainForm.Designer.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Update="Presentation\MainForm.resx">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Update="Presentation\SettingsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Presentation\MesSettingsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Presentation\ProductionDashboardForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Presentation\ProductionDashboardForm.Designer.cs">
+      <DependentUpon>ProductionDashboardForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Update="Presentation\ProductionDashboardForm.resx">
+      <DependentUpon>ProductionDashboardForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Update="Presentation\SettingsForm.Designer.cs">
+      <DependentUpon>SettingsForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Update="Presentation\SettingsForm.resx">
+      <DependentUpon>SettingsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Update="Presentation\BasicInformationTouchSettingsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Presentation\BasicInformationTouchSettingsForm.Designer.cs">
+      <DependentUpon>BasicInformationTouchSettingsForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Update="Presentation\BasicInformationTouchSettingsForm.resx">
+      <DependentUpon>BasicInformationTouchSettingsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Update="Presentation\TouchKeyboardForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Presentation\TouchKeyboardForm.Designer.cs">
+      <DependentUpon>TouchKeyboardForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Update="Presentation\TouchKeyboardForm.resx">
+      <DependentUpon>TouchKeyboardForm.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+
+</Project>
