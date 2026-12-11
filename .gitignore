@@ -4,3 +4,6 @@
 *.user
 *.suo
 Thumbs.db
+
+**/img/*
+!**/img/README.md
